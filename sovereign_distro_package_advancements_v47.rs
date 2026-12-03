@@ -427,11 +427,11 @@ pub trait PackageLifecycleObserverV47 {
     fn on_state_changed(&mut self, package_name: &str, new_state: &str);
 }
 
-pub struct OmarchyStatusWidgetObserverV47 {
+pub struct SigmaOSStatusWidgetObserverV47 {
     pub last_status: String,
 }
 
-impl OmarchyStatusWidgetObserverV47 {
+impl SigmaOSStatusWidgetObserverV47 {
     pub fn new() -> Self {
         Self {
             last_status: "Idle".to_string(),
@@ -439,9 +439,9 @@ impl OmarchyStatusWidgetObserverV47 {
     }
 }
 
-impl PackageLifecycleObserverV47 for OmarchyStatusWidgetObserverV47 {
+impl PackageLifecycleObserverV47 for SigmaOSStatusWidgetObserverV47 {
     fn on_state_changed(&mut self, package_name: &str, new_state: &str) {
-        self.last_status = format!("[Omarchy-Widget] Pkg '{}' -> {}", package_name, new_state);
+        self.last_status = format!("[SigmaOS-Widget] Pkg '{}' -> {}", package_name, new_state);
     }
 }
 
@@ -1376,7 +1376,7 @@ mod tests {
         assert!(exec_res.contains("InstallPackage"));
 
         // Observer
-        let mut observer = OmarchyStatusWidgetObserverV47::new();
+        let mut observer = SigmaOSStatusWidgetObserverV47::new();
         observer.on_state_changed("htop", "Installed");
         assert!(observer.last_status.contains("htop"));
 

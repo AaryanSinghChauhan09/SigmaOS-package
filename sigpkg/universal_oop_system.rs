@@ -5991,8 +5991,8 @@ impl Default for SystemdSysextAdapter {
     }
 }
 
-pub struct OmarchyPackageBridgeAdapter;
-impl OmarchyPackageBridgeAdapter {
+pub struct SigmaOSPackageBridgeAdapter;
+impl SigmaOSPackageBridgeAdapter {
     pub fn new() -> Self {
         Self
     }
@@ -6006,7 +6006,7 @@ impl OmarchyPackageBridgeAdapter {
     }
 }
 
-impl Default for OmarchyPackageBridgeAdapter {
+impl Default for SigmaOSPackageBridgeAdapter {
     fn default() -> Self {
         Self::new()
     }
@@ -8075,7 +8075,7 @@ Description: Hook test";
     }
 
     #[test]
-    fn test_linux_distro_adapters_bedrock_distrobox_sysext_omarchy() {
+    fn test_linux_distro_adapters_bedrock_distrobox_sysext_sigmaos() {
         // 1. Bedrock Stratum Adapter
         let bedrock = BedrockStratumAdapter::new();
         let arch_path = bedrock.resolve_stratum_path("arch", "/usr/bin/pacman");
@@ -8092,13 +8092,13 @@ Description: Hook test";
         let path = sysext.mount_extension("developer-tools").unwrap();
         assert_eq!(path, "/var/lib/extensions/developer-tools.raw");
 
-        // 4. Omarchy Package Bridge
-        let omarchy = OmarchyPackageBridgeAdapter::new();
+        // 4. SigmaOS Package Bridge
+        let sigmaos = SigmaOSPackageBridgeAdapter::new();
         assert_eq!(
-            omarchy.bridge_package("hyprland"),
+            sigmaos.bridge_package("hyprland"),
             "sovereign-desktop-shell"
         );
-        assert_eq!(omarchy.bridge_package("custom-tool"), "custom-tool");
+        assert_eq!(sigmaos.bridge_package("custom-tool"), "custom-tool");
     }
 
     #[test]

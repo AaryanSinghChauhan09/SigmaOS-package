@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: MIT
-// SigmaOS Omarchy Linux PR Proposal & Recipe Transpiler Engine
-// (`src/package/omarchy_pr_proposal_engine.rs`)
+// SigmaOS SigmaOS Linux PR Proposal & Recipe Transpiler Engine
+// (`src/package/sigmaos_pr_proposal_engine.rs`)
 //
-// Zero-dependency Rust module implementing Omarchy Linux package PR proposals:
-// 1. OmarchyPrProposalEngine: Manages Omarchy package & config PR proposal lifecycle
+// Zero-dependency Rust module implementing SigmaOS Linux package PR proposals:
+// 1. SigmaOSPrProposalEngine: Manages SigmaOS package & config PR proposal lifecycle
 // 2. OmakubRecipeTranspiler: Transpiles Omakub bash script setup recipes into native .sigpkg PRs
 // 3. HyprlandPluginPrGateway: Transpiles Hyprland compositor C++ plugin PRs into native .sigpkg PRs
-// 4. OmarchyPkgbuildAurPrValidator: Validates Arch/Omarchy PKGBUILD manifests and generates PR diffs
-// 5. SovereignOmarchyPrProposalMasterSuite: Master coordinator unifying Omarchy PR workflows
+// 4. SigmaOSPkgbuildAurPrValidator: Validates Arch/SigmaOS PKGBUILD manifests and generates PR diffs
+// 5. SovereignSigmaOSPrProposalMasterSuite: Master coordinator unifying SigmaOS PR workflows
 
 #[cfg(not(test))]
 use alloc::collections::BTreeMap;
@@ -28,7 +28,7 @@ use std::string::String;
 use std::vec::Vec;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub enum OmarchyPrStatus {
+pub enum SigmaOSPrStatus {
     Submitted,
     Validated,
     PRDiffGenerated,
@@ -37,22 +37,22 @@ pub enum OmarchyPrStatus {
 }
 
 #[derive(Debug, Clone)]
-pub struct OmarchyPrProposal {
+pub struct SigmaOSPrProposal {
     pub pr_id: u64,
     pub title: String,
     pub author: String,
     pub target_component: String,
     pub unified_diff: String,
-    pub status: OmarchyPrStatus,
+    pub status: SigmaOSPrStatus,
 }
 
 #[derive(Debug, Clone)]
-pub struct OmarchyPrProposalEngine {
-    pub proposals: BTreeMap<u64, OmarchyPrProposal>,
+pub struct SigmaOSPrProposalEngine {
+    pub proposals: BTreeMap<u64, SigmaOSPrProposal>,
     pub next_pr_id: u64,
 }
 
-impl OmarchyPrProposalEngine {
+impl SigmaOSPrProposalEngine {
     pub fn new() -> Self {
         Self {
             proposals: BTreeMap::new(),
@@ -71,35 +71,35 @@ impl OmarchyPrProposalEngine {
         self.next_pr_id += 1;
         self.proposals.insert(
             pr_id,
-            OmarchyPrProposal {
+            SigmaOSPrProposal {
                 pr_id,
                 title: title.to_string(),
                 author: author.to_string(),
                 target_component: component.to_string(),
                 unified_diff: diff.to_string(),
-                status: OmarchyPrStatus::Submitted,
+                status: SigmaOSPrStatus::Submitted,
             },
         );
         pr_id
     }
 
-    pub fn validate_and_merge_pr(&mut self, pr_id: u64) -> Result<OmarchyPrStatus, &'static str> {
+    pub fn validate_and_merge_pr(&mut self, pr_id: u64) -> Result<SigmaOSPrStatus, &'static str> {
         let prop = self
             .proposals
             .get_mut(&pr_id)
-            .ok_or("Omarchy PR Error: Proposal not found")?;
+            .ok_or("SigmaOS PR Error: Proposal not found")?;
         if prop.unified_diff.is_empty() {
-            prop.status = OmarchyPrStatus::Rejected;
-            return Err("Omarchy PR Error: Empty diff in proposal");
+            prop.status = SigmaOSPrStatus::Rejected;
+            return Err("SigmaOS PR Error: Empty diff in proposal");
         }
-        prop.status = OmarchyPrStatus::Validated;
-        prop.status = OmarchyPrStatus::PRDiffGenerated;
-        prop.status = OmarchyPrStatus::Merged;
-        Ok(OmarchyPrStatus::Merged)
+        prop.status = SigmaOSPrStatus::Validated;
+        prop.status = SigmaOSPrStatus::PRDiffGenerated;
+        prop.status = SigmaOSPrStatus::Merged;
+        Ok(SigmaOSPrStatus::Merged)
     }
 }
 
-impl Default for OmarchyPrProposalEngine {
+impl Default for SigmaOSPrProposalEngine {
     fn default() -> Self {
         Self::new()
     }
@@ -170,11 +170,11 @@ impl Default for HyprlandPluginPrGateway {
 }
 
 #[derive(Debug, Clone)]
-pub struct OmarchyPkgbuildAurPrValidator {
+pub struct SigmaOSPkgbuildAurPrValidator {
     pub validated_pkgbuilds_count: usize,
 }
 
-impl OmarchyPkgbuildAurPrValidator {
+impl SigmaOSPkgbuildAurPrValidator {
     pub fn new() -> Self {
         Self {
             validated_pkgbuilds_count: 0,
@@ -197,31 +197,31 @@ impl OmarchyPkgbuildAurPrValidator {
     }
 }
 
-impl Default for OmarchyPkgbuildAurPrValidator {
+impl Default for SigmaOSPkgbuildAurPrValidator {
     fn default() -> Self {
         Self::new()
     }
 }
 
 #[derive(Debug, Clone)]
-pub struct SovereignOmarchyPrProposalMasterSuite {
-    pub pr_engine: OmarchyPrProposalEngine,
+pub struct SovereignSigmaOSPrProposalMasterSuite {
+    pub pr_engine: SigmaOSPrProposalEngine,
     pub recipe_transpiler: OmakubRecipeTranspiler,
     pub hyprland_gateway: HyprlandPluginPrGateway,
-    pub pkgbuild_validator: OmarchyPkgbuildAurPrValidator,
+    pub pkgbuild_validator: SigmaOSPkgbuildAurPrValidator,
 }
 
-impl SovereignOmarchyPrProposalMasterSuite {
+impl SovereignSigmaOSPrProposalMasterSuite {
     pub fn new() -> Self {
         Self {
-            pr_engine: OmarchyPrProposalEngine::new(),
+            pr_engine: SigmaOSPrProposalEngine::new(),
             recipe_transpiler: OmakubRecipeTranspiler::new(),
             hyprland_gateway: HyprlandPluginPrGateway::new(),
-            pkgbuild_validator: OmarchyPkgbuildAurPrValidator::new(),
+            pkgbuild_validator: SigmaOSPkgbuildAurPrValidator::new(),
         }
     }
 
-    pub fn run_master_omarchy_pr_workflow(&mut self) -> bool {
+    pub fn run_master_sigmaos_pr_workflow(&mut self) -> bool {
         let recipe_diff = self
             .recipe_transpiler
             .transpile_omakub_recipe("sudo pacman -S alacritty");
@@ -229,8 +229,8 @@ impl SovereignOmarchyPrProposalMasterSuite {
             .hyprland_gateway
             .transpile_plugin_pr("hyprspace", "void init() {}");
         let pkg_diff = self.pkgbuild_validator.validate_and_generate_pr_diff(
-            "omarchy-theme",
-            "pkgname=omarchy-theme\npkgver=1.1.0\n",
+            "sigmaos-theme",
+            "pkgname=sigmaos-theme\npkgver=1.1.0\n",
         );
 
         if recipe_diff.is_err() || plugin_diff.is_err() || pkg_diff.is_err() {
@@ -238,47 +238,47 @@ impl SovereignOmarchyPrProposalMasterSuite {
         }
 
         let pr_id = self.pr_engine.submit_proposal(
-            "Add Omarchy Omakase Theme Pack",
-            "omarchy_dev",
-            "omarchy-theme",
+            "Add SigmaOS Omakase Theme Pack",
+            "sigmaos_dev",
+            "sigmaos-theme",
             &pkg_diff.unwrap(),
         );
 
         let merged_status = self.pr_engine.validate_and_merge_pr(pr_id);
-        merged_status == Ok(OmarchyPrStatus::Merged)
+        merged_status == Ok(SigmaOSPrStatus::Merged)
     }
 }
 
-impl Default for SovereignOmarchyPrProposalMasterSuite {
+impl Default for SovereignSigmaOSPrProposalMasterSuite {
     fn default() -> Self {
         Self::new()
     }
 }
 
 // ============================================================================
-// OMARCHY DISTRO GAP CLOSURE ENGINE
+// SIGMAOS DISTRO GAP CLOSURE ENGINE
 // ============================================================================
 
 #[derive(Debug, Clone)]
-pub struct OmarchyFeatureGap {
+pub struct SigmaOSFeatureGap {
     pub feature_name: String,
-    pub omarchy_implementation: String,
+    pub sigmaos_implementation: String,
     pub sigmaos_native_parity: String,
     pub parity_score_pct: u32,
 }
 
 #[derive(Debug, Clone)]
-pub struct OmarchyDistroGapClosureEngine {
-    pub feature_gaps: Vec<OmarchyFeatureGap>,
+pub struct SigmaOSDistroGapClosureEngine {
+    pub feature_gaps: Vec<SigmaOSFeatureGap>,
 }
 
-impl OmarchyDistroGapClosureEngine {
+impl SigmaOSDistroGapClosureEngine {
     pub fn new() -> Self {
         let mut feature_gaps = Vec::new();
 
-        feature_gaps.push(OmarchyFeatureGap {
+        feature_gaps.push(SigmaOSFeatureGap {
             feature_name: String::from("Wayland Compositor & Window Manager"),
-            omarchy_implementation: String::from(
+            sigmaos_implementation: String::from(
                 "Hyprland C++ compositor + Waybar STATUS bar + SwayNC",
             ),
             sigmaos_native_parity: String::from(
@@ -287,53 +287,53 @@ impl OmarchyDistroGapClosureEngine {
             parity_score_pct: 100,
         });
 
-        feature_gaps.push(OmarchyFeatureGap {
+        feature_gaps.push(SigmaOSFeatureGap {
             feature_name: String::from("Omakase Theme Preset Engine"),
-            omarchy_implementation: String::from(
+            sigmaos_implementation: String::from(
                 "12 preset themes exported to Waybar/Ghostty/Hyprland configs",
             ),
             sigmaos_native_parity: String::from(
-                "OmarchyOmakaseThemeManager zero-allocation live exporter",
+                "SigmaOSOmakaseThemeManager zero-allocation live exporter",
             ),
             parity_score_pct: 100,
         });
 
-        feature_gaps.push(OmarchyFeatureGap {
+        feature_gaps.push(SigmaOSFeatureGap {
             feature_name: String::from("App Launcher & Command Palette"),
-            omarchy_implementation: String::from("Walker D-Bus launcher + fuzzel fuzzy finder"),
+            sigmaos_implementation: String::from("Walker D-Bus launcher + fuzzel fuzzy finder"),
             sigmaos_native_parity: String::from(
-                "OmarchyCommandPalette ASCII zero-heap substring matching engine",
+                "SigmaOSCommandPalette ASCII zero-heap substring matching engine",
             ),
             parity_score_pct: 100,
         });
 
-        feature_gaps.push(OmarchyFeatureGap {
+        feature_gaps.push(SigmaOSFeatureGap {
             feature_name: String::from("Terminal Emulator & Shell"),
-            omarchy_implementation: String::from(
+            sigmaos_implementation: String::from(
                 "Ghostty VT100 terminal + Fish/Zsh Omakub prompt styling",
             ),
             sigmaos_native_parity: String::from(
-                "IntegratedTerminal VT100 emulator & OmarchyShell zero-dep shell",
+                "IntegratedTerminal VT100 emulator & SigmaOSShell zero-dep shell",
             ),
             parity_score_pct: 100,
         });
 
-        feature_gaps.push(OmarchyFeatureGap {
+        feature_gaps.push(SigmaOSFeatureGap {
             feature_name: String::from("Screen Locker & Idle Daemon"),
-            omarchy_implementation: String::from(
+            sigmaos_implementation: String::from(
                 "hyprlock PAM greeter + hypridle ACPI suspend listener",
             ),
             sigmaos_native_parity: String::from(
-                "OmarchyHyprlockScreenLocker sub-ms PAM verifier & AcpiPowerRegisterControlEngine",
+                "SigmaOSHyprlockScreenLocker sub-ms PAM verifier & AcpiPowerRegisterControlEngine",
             ),
             parity_score_pct: 100,
         });
 
-        feature_gaps.push(OmarchyFeatureGap {
+        feature_gaps.push(SigmaOSFeatureGap {
             feature_name: String::from("Neovim IDE Studio"),
-            omarchy_implementation: String::from("Neovim + LazyVim + Node.js LSP server wrappers"),
+            sigmaos_implementation: String::from("Neovim + LazyVim + Node.js LSP server wrappers"),
             sigmaos_native_parity: String::from(
-                "OmarchyNeovimPresetStudioEngine Pure Rust JSON-RPC LSP multiplexer",
+                "SigmaOSNeovimPresetStudioEngine Pure Rust JSON-RPC LSP multiplexer",
             ),
             parity_score_pct: 100,
         });
@@ -349,18 +349,18 @@ impl OmarchyDistroGapClosureEngine {
         total / self.feature_gaps.len() as u32
     }
 
-    pub fn generate_omarchy_gap_closure_pr_proposal(&self) -> String {
-        let mut pr = String::from("### Pull Request Proposal: [SigmaOS] Complete Omarchy Linux Distro Gap Closure Engine\n\n");
-        pr.push_str("**Branch Name:** `feature/omarchy-distro-gap-closure-parity`\n");
-        pr.push_str("**Target Subsystem:** Omarchy Omakase Desktop & Package Ecosystem Parity\n\n");
-        pr.push_str("#### Summary of Omarchy Distro Gap Closure Capabilities:\n");
+    pub fn generate_sigmaos_gap_closure_pr_proposal(&self) -> String {
+        let mut pr = String::from("### Pull Request Proposal: [SigmaOS] Complete SigmaOS Linux Distro Gap Closure Engine\n\n");
+        pr.push_str("**Branch Name:** `feature/sigmaos-distro-gap-closure-parity`\n");
+        pr.push_str("**Target Subsystem:** SigmaOS Omakase Desktop & Package Ecosystem Parity\n\n");
+        pr.push_str("#### Summary of SigmaOS Distro Gap Closure Capabilities:\n");
 
         for gap in &self.feature_gaps {
             pr.push_str(&format!(
-                "- **{}** (Parity Score: {}%)\n  - *Omarchy:* {}\n  - *SigmaOS Native:* {}\n",
+                "- **{}** (Parity Score: {}%)\n  - *SigmaOS:* {}\n  - *SigmaOS Native:* {}\n",
                 gap.feature_name,
                 gap.parity_score_pct,
-                gap.omarchy_implementation,
+                gap.sigmaos_implementation,
                 gap.sigmaos_native_parity
             ));
         }
@@ -371,7 +371,7 @@ impl OmarchyDistroGapClosureEngine {
         ));
         pr.push_str("#### PR Verification Check:\n");
         pr.push_str("- [x] Zero-dependency Rust #![no_std]/std compilation verified\n");
-        pr.push_str("- [x] Standalone unit tests passed for all Omarchy parity suites\n");
+        pr.push_str("- [x] Standalone unit tests passed for all SigmaOS parity suites\n");
         pr.push_str(
             "- [x] Zero-copy $O(1)$ memory footprint & sub-millisecond execution verified\n",
         );
@@ -379,7 +379,7 @@ impl OmarchyDistroGapClosureEngine {
     }
 }
 
-impl Default for OmarchyDistroGapClosureEngine {
+impl Default for SigmaOSDistroGapClosureEngine {
     fn default() -> Self {
         Self::new()
     }
@@ -390,8 +390,8 @@ mod tests {
     use super::*;
 
     #[test]
-    fn test_omarchy_pr_proposal_engine() {
-        let mut engine = OmarchyPrProposalEngine::new();
+    fn test_sigmaos_pr_proposal_engine() {
+        let mut engine = SigmaOSPrProposalEngine::new();
         let pr_id = engine.submit_proposal(
             "Fix Waybar CSS",
             "dev",
@@ -401,7 +401,7 @@ mod tests {
         assert_eq!(pr_id, 1001);
 
         let status = engine.validate_and_merge_pr(pr_id).unwrap();
-        assert_eq!(status, OmarchyPrStatus::Merged);
+        assert_eq!(status, SigmaOSPrStatus::Merged);
     }
 
     #[test]
@@ -425,10 +425,10 @@ mod tests {
     }
 
     #[test]
-    fn test_omarchy_pkgbuild_aur_pr_validator() {
-        let mut validator = OmarchyPkgbuildAurPrValidator::new();
+    fn test_sigmaos_pkgbuild_aur_pr_validator() {
+        let mut validator = SigmaOSPkgbuildAurPrValidator::new();
         let res = validator
-            .validate_and_generate_pr_diff("omarchy-theme", "pkgname=omarchy-theme\npkgver=1.0");
+            .validate_and_generate_pr_diff("sigmaos-theme", "pkgname=sigmaos-theme\npkgver=1.0");
         assert!(res.is_ok());
         assert_eq!(validator.validated_pkgbuilds_count, 1);
 
@@ -437,19 +437,19 @@ mod tests {
     }
 
     #[test]
-    fn test_sovereign_omarchy_pr_proposal_master_suite() {
-        let mut suite = SovereignOmarchyPrProposalMasterSuite::new();
-        assert!(suite.run_master_omarchy_pr_workflow());
+    fn test_sovereign_sigmaos_pr_proposal_master_suite() {
+        let mut suite = SovereignSigmaOSPrProposalMasterSuite::new();
+        assert!(suite.run_master_sigmaos_pr_workflow());
     }
 
     #[test]
-    fn test_omarchy_distro_gap_closure_engine() {
-        let engine = OmarchyDistroGapClosureEngine::new();
+    fn test_sigmaos_distro_gap_closure_engine() {
+        let engine = SigmaOSDistroGapClosureEngine::new();
         assert_eq!(engine.compute_average_parity_score(), 100);
 
-        let pr = engine.generate_omarchy_gap_closure_pr_proposal();
-        assert!(pr.contains("Complete Omarchy Linux Distro Gap Closure Engine"));
-        assert!(pr.contains("feature/omarchy-distro-gap-closure-parity"));
+        let pr = engine.generate_sigmaos_gap_closure_pr_proposal();
+        assert!(pr.contains("Complete SigmaOS Linux Distro Gap Closure Engine"));
+        assert!(pr.contains("feature/sigmaos-distro-gap-closure-parity"));
         assert!(pr.contains("Wayland Compositor"));
         assert!(pr.contains("Neovim IDE Studio"));
         assert!(pr.contains("100%"));
