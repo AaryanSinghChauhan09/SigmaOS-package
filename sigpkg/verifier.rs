@@ -127,7 +127,7 @@ impl Default for CryptoVerifier {
     }
 }
 
-/// Arch Linux Signstar inspired package signing request
+/// SigmaOS Signstar inspired package signing request
 #[derive(Debug, Clone)]
 pub struct SignstarSigningRequest {
     pub package_name: String,
@@ -137,7 +137,7 @@ pub struct SignstarSigningRequest {
     pub format: String,
 }
 
-/// Arch Linux Signstar inspired package signing response
+/// SigmaOS Signstar inspired package signing response
 #[derive(Debug, Clone)]
 pub struct SignstarSigningResponse {
     pub request_id: String,

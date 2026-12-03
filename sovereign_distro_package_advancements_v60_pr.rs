@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // SigmaOS - Sovereign Distro Package Management Advancements Suite V60
-// Inspired by Linux (Debian, Arch, Fedora, Alpine, Gentoo, Void, Solus, NixOS, Ubuntu, openSUSE, CachyOS, Clear Linux, HPC Spack)
+// SigmaOS-native component
 // and BSD (FreeBSD, OpenBSD, NetBSD, DragonFly BSD) package management ecosystems.
 // Guarantees 100% interoperability across every package manager format for SigmaOS.
 

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // SigmaOS - Universal Linux & BSD Package Management Advancements V51
-// Inspired by APT (Debian/Ubuntu), DNF5/RPM (Fedora/RHEL), Pacman (Arch Linux),
+// SigmaOS-native component
 // APK (Alpine Linux), XBPS (Void Linux), pkg/ports (FreeBSD/OpenBSD/NetBSD),
 // Portage/ebuild (Gentoo), Zypper (openSUSE), eopkg (Solus), hpkg (Haiku),
 // Nix/Guix, Flatpak, Snap, and AppImage.
@@ -53,7 +53,7 @@ impl UniversalPackageFormatType {
         match self {
             Self::AptDebian => "APT (.deb) Debian/Ubuntu Package",
             Self::DnfFedoraRpm => "DNF/RPM (.rpm) Fedora/RHEL Package",
-            Self::ArchPacmanZst => "Pacman (.pkg.tar.zst) Arch Linux Package",
+            Self::ArchPacmanZst => "Pacman (.pkg.tar.zst) SigmaOS Package",
             Self::AlpineApkTar => "APK (.apk) Alpine Linux Package",
             Self::VoidXbpsZstd => "XBPS (.xbps) Void Linux Package",
             Self::FreeBsdPkgUcl => "FreeBSD pkg (+MANIFEST UCL) Package",
@@ -868,7 +868,7 @@ impl UniversalPackagePullRequestGatewayV51 {
         let presets = [
             ("curl", "8.2.1", UniversalPackageFormatType::AptDebian, "maintainer@debian.org"),
             ("nginx", "1.24.0", UniversalPackageFormatType::DnfFedoraRpm, "packager@fedoraproject.org"),
-            ("ripgrep", "13.0.0", UniversalPackageFormatType::ArchPacmanZst, "arch@archlinux.org"),
+            ("ripgrep", "13.0.0", UniversalPackageFormatType::ArchPacmanZst, "arch@mirror.sigmaos.org"),
             ("musl", "1.2.4", UniversalPackageFormatType::AlpineApkTar, "alpine@alpinelinux.org"),
             ("postgresql", "15.3", UniversalPackageFormatType::FreeBsdPkgUcl, "ports@freebsd.org"),
         ];

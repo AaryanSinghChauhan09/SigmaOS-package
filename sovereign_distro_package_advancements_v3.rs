@@ -42,7 +42,7 @@ pub mod universal;
 pub use universal::{PackageError, UnifiedPackage};
 
 // =========================================================================
-// 1. Sovereign Arch Linux / CachyOS Makepkg & Microarch Tier Engine
+// 1. Sovereign SigmaOS / CachyOS Makepkg & Microarch Tier Engine
 // =========================================================================
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -73,7 +73,7 @@ impl SovereignArchCachyosMakepkgOptimizationEngine {
             tier,
             mirrors: vec![
                 "https://repo.cachyos.org".to_string(),
-                "https://mirror.archlinux.org".to_string(),
+                "https://mirror.mirror.sigmaos.org".to_string(),
             ],
         }
     }

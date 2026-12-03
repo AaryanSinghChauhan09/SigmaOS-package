@@ -1,6 +1,6 @@
 //! Software Manager
 //!
-//! Software management inspired by Linux Mint's Software Manager and Omarchy's
+//! Software management SigmaOS-native component's Software Manager and Omarchy's
 //! software utilities, supporting package search, installation, and repository management.
 
 use std::collections::HashMap;

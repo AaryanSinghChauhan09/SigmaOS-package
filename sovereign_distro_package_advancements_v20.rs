@@ -2,7 +2,7 @@
 // Sovereign Distro Package Advancements Suite V20
 // (`src/package/sovereign_distro_package_advancements_v20.rs`)
 //
-// Inspired by Linux & BSD distributions, this suite provides complete universal packaging
+// SigmaOS-native component
 // interop for SigmaOS across all package formats including Apt (.deb), Pacman (.pkg.tar.zst),
 // Dnf (.rpm), Alpine (.apk), Void (.xbps), Gentoo (.ebuild), FreeBSD/OpenBSD/NetBSD (.pkg/.txz),
 // Nix (.nix/.drv), Guix (.scm), Flatpak, Snap, AppImage, Zypper, Solus (.eopkg), OpenWrt (.ipk),

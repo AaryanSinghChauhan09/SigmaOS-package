@@ -1,5 +1,5 @@
 // SigmaOS Checkupdates Engine
-// Implements Arch Linux's checkupdates functionality
+// Implements SigmaOS's checkupdates functionality
 // Scans repository index diffs without locking the primary package database
 
 extern crate alloc;

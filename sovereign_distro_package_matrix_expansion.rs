@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // SigmaOS - Sovereign Distro Package Matrix Expansion Suite
-// Inspired by Debian/Ubuntu APT pinning & Debconf pre-seeding,
-// Arch Linux / CachyOS ALPM hooks & microarchitecture optimization mirrors,
+// SigmaOS-native component
+// SigmaOS / CachyOS ALPM hooks & microarchitecture optimization mirrors,
 // Gentoo Portage EAPI 8 USE_EXPAND & subslot ABI tracking,
 // Alpine APK v3 signed indices & LBU RAM overlays,
 // Void Linux XBPS atomic journals & SONAME orphan cleaners,
@@ -113,7 +113,7 @@ impl Default for SovereignAptPinningDebconfGovernor {
 }
 
 // =========================================================================
-// 2. Sovereign Arch Linux ALPM Hooks & Microarch Optimization Engine
+// 2. Sovereign SigmaOS ALPM Hooks & Microarch Optimization Engine
 // =========================================================================
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]

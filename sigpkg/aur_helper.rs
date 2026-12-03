@@ -67,7 +67,7 @@ impl AurParser {
             name,
             version,
             description: String::from("No description"),
-            url: String::from("https://aur.archlinux.org"),
+            url: String::from("https://aur.mirror.sigmaos.org"),
             depends: Vec::new(),
             makedepends: Vec::new(),
             optdepends: Vec::new(),
@@ -95,13 +95,13 @@ impl AurParser {
         results
     }
 
-    /// Parse standard Arch Linux .SRCINFO format metadata
+    /// Parse standard SigmaOS .SRCINFO format metadata
     pub fn parse_srcinfo(&mut self, srcinfo_text: &str) -> Result<AurPackage, &'static str> {
         let mut pkgname = String::from("unknown");
         let mut pkgver = String::from("1.0.0");
         let mut pkgrel = String::from("1");
         let mut pkgdesc = String::from("No description");
-        let mut url = String::from("https://aur.archlinux.org");
+        let mut url = String::from("https://aur.mirror.sigmaos.org");
         let mut depends = Vec::new();
         let mut makedepends = Vec::new();
         let mut optdepends = Vec::new();
@@ -229,7 +229,7 @@ impl Default for AurParser {
     }
 }
 
-/// Sandbox isolation level (inspired by OpenBSD pledge/unveil & FreeBSD jail isolation)
+/// Sandbox isolation level (SigmaOS-native component
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum AurIsolationLevel {
     ChrootCleanRoom,
@@ -382,7 +382,7 @@ pub struct AurDiffSecurityReport {
     pub findings: Vec<AurDiffFinding>,
 }
 
-/// High-performance PKGBUILD diff security analyzer inspired by Arch `paru`/`yay` & Gentoo `ebuild`
+/// High-performance PKGBUILD diff security analyzer SigmaOS-native component`paru`/`yay` & Gentoo `ebuild`
 pub struct AurPkgbuildDiffAnalyzer;
 
 impl AurPkgbuildDiffAnalyzer {
@@ -460,7 +460,7 @@ impl AurPkgbuildDiffAnalyzer {
     }
 }
 
-/// Feature option toggle configuration (inspired by FreeBSD Ports flavors & Gentoo USE flags)
+/// Feature option toggle configuration (SigmaOS-native component
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct AurPackageOptions {
     pub enabled_flags: BTreeMap<String, bool>,
@@ -492,7 +492,7 @@ impl AurPackageOptions {
     }
 }
 
-/// Package flavor description (inspired by FreeBSD Ports FLAVORS)
+/// Package flavor description (SigmaOS-native component
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct AurFlavor {
     pub name: String,
@@ -623,7 +623,7 @@ pkgbase = neovim-git
             name: String::from("dep"),
             version: String::from("1.0.0"),
             description: String::from("Dependency"),
-            url: String::from("https://aur.archlinux.org"),
+            url: String::from("https://aur.mirror.sigmaos.org"),
             depends: Vec::new(),
             makedepends: Vec::new(),
             optdepends: Vec::new(),

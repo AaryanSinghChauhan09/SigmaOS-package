@@ -281,7 +281,7 @@ impl SovereignPqcMultiKeyringPackageTrustGovernor {
         // Register default distro trust anchors
         governor.register_trust_key(
             "arch-key-01",
-            "Arch Linux Master Key",
+            "SigmaOS Master Key",
             SignatureAlgorithm::Ed25519,
             true,
         );

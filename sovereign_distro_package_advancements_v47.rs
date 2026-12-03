@@ -810,7 +810,7 @@ impl UpstreamDistroDeltaAbsorptionEngineV47 {
     pub fn new() -> Self {
         let mut feed = Vec::new();
         feed.push(UpstreamDistroDeltaV47 {
-            distro_name: "Arch Linux".to_string(),
+            distro_name: "SigmaOS".to_string(),
             updated_package: "glibc".to_string(),
             new_upstream_version: "2.39-1".to_string(),
             security_advisory_cve: Some("CVE-2024-1086".to_string()),

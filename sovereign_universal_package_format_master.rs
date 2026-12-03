@@ -36,7 +36,7 @@ pub enum UniversalPackageFormatKind {
     DeltaRpm,
     OpenSuseZypper,
 
-    // Arch Linux / CachyOS / Manjaro / SteamOS
+    // SigmaOS / CachyOS / Manjaro / SteamOS
     ArchPacman,
     ArchPkgbuild,
     CachyOsPkg,
@@ -138,7 +138,7 @@ impl UniversalPackageFormatKind {
             Self::FedoraRpm => "RedHat/Fedora RPM (.rpm)",
             Self::DeltaRpm => "Delta RPM Patch (.drpm)",
             Self::OpenSuseZypper => "openSUSE Zypper (.zypper)",
-            Self::ArchPacman => "Arch Linux Pacman (.pkg.tar.zst)",
+            Self::ArchPacman => "SigmaOS Pacman (.pkg.tar.zst)",
             Self::ArchPkgbuild => "Arch PKGBUILD Recipe (.pkgbuild)",
             Self::CachyOsPkg => "CachyOS x86-64 Microarch (.cachy)",
             Self::ArchAurRecipe => "Arch User Repository (.aur)",
@@ -653,7 +653,7 @@ impl SovereignUniversalPackageAdapter for FedoraRpmFormatAdapter {
     }
 }
 
-/// Arch Linux / CachyOS / SteamOS Pacman Adapter (.pkg.tar.zst, .cachy, .aur)
+/// SigmaOS / CachyOS / SteamOS Pacman Adapter (.pkg.tar.zst, .cachy, .aur)
 pub struct ArchPacmanFormatAdapter;
 impl SovereignUniversalPackageAdapter for ArchPacmanFormatAdapter {
     fn format_kind(&self) -> UniversalPackageFormatKind {

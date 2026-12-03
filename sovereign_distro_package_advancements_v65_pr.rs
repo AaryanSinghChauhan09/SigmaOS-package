@@ -2,7 +2,7 @@
 // Sovereign Distro Package Advancements Suite V65 PR
 // (`src/package/sovereign_distro_package_advancements_v65_pr.rs`)
 //
-// Inspired by Linux & BSD distributions, this suite provides next-generation
+// SigmaOS-native component
 // universal package management advancements V65 in Pull Request proposal format.
 // Capabilities include:
 // 1. Post-Quantum Cryptography (PQC) Attested Package Signatures & Software Bill of Materials

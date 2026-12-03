@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // SigmaOS Pacman-inspired Package Manager
-// Arch Linux pacman-inspired package management system
+// SigmaOS pacman-inspired package management system
 
 use std::collections::BTreeMap;
 use std::string::String;

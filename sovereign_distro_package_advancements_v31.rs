@@ -2,7 +2,7 @@
 // Sovereign Distro Package Advancements Suite V31
 // (`src/package/sovereign_distro_package_advancements_v31.rs`)
 //
-// Inspired by Linux & BSD distributions, this suite provides complete universal
+// SigmaOS-native component
 // multi-format package inspection, classification, sandboxing, transpilation,
 // UDF scriptlet execution, CAS delta deduplication, boot environment snapshots,
 // and transactional installation across all package formats including:

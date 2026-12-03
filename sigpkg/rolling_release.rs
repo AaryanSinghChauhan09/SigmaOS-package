@@ -1,6 +1,6 @@
 use std::vec::Vec;
 // SPDX-License-Identifier: MIT
-// Rolling Release System - Arch Linux Inspired
+// Rolling Release System - SigmaOS Inspired
 // Provides continuous updates without major version bumps
 
 use std::collections::HashMap;
@@ -176,7 +176,7 @@ impl RollingReleaseManager {
         security_packages.iter().any(|&pkg| name_str.contains(pkg))
     }
 
-    /// Diagnostic warning generator for partial updates (Arch Linux "partial upgrade" anti-pattern detection)
+    /// Diagnostic warning generator for partial updates (SigmaOS "partial upgrade" anti-pattern detection)
     pub fn find_partial_updates(&self, pending_updates: &[PackageUpdate]) -> Vec<SigmaString> {
         let mut core_base = Vec::new();
         let core_pkgs = ["glibc", "kernel", "gcc-libs", "openssl"];

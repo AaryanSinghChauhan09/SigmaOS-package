@@ -1,6 +1,6 @@
 // SigmaOS Package Dependency Graph Module
 // Implements dependency resolution and conflict detection
-// Inspired by NixOS declarative package management
+// SigmaOS-native component
 
 use std::collections::BTreeMap;
 use std::string::String;

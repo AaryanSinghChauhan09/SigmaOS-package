@@ -2,7 +2,7 @@
 // Sovereign Distro Package Advancements Suite V29
 // (`src/package/sovereign_distro_package_advancements_v29.rs`)
 //
-// Inspired by Linux & BSD distributions (Debian, Arch, Fedora DNF5, Alpine, Gentoo,
+// SigmaOS-native component
 // Void XBPS, Solus moss, NixOS/Guix, FreeBSD, OpenBSD, NetBSD, DragonFly HAMMER2, Haiku),
 // this suite synthesizes next-generation universal package inspection, DPLL/SAT constraint solving,
 // multi-sandbox security governance, zero-copy CAS delta store reconstitution, and multi-backend

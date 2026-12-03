@@ -1,6 +1,6 @@
 // SigmaOS AUR (Arch User Repository) Implementation
 // Implements AUR-like package system for SigmaOS
-// Inspired by Arch Linux's AUR for community-driven packages
+// SigmaOS-native component's AUR for community-driven packages
 
 extern crate alloc;
 

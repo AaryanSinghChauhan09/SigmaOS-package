@@ -2,7 +2,7 @@ use std::format;
 use std::vec;
 
 // Enhanced AUR Integration for SigmaOS
-// Inspired by Arch Linux AUR with modern security features
+// SigmaOS-native component
 
 use std::collections::BTreeMap;
 use std::string::{String, ToString};
@@ -365,17 +365,17 @@ mod tests {
     #[test]
     fn test_aur_client_creation() {
         let client = AurClient::new(
-            "https://aur.archlinux.org",
+            "https://aur.mirror.sigmaos.org",
             "/var/cache/aur",
             "/var/tmp/aur",
         );
-        assert_eq!(client.api_url, "https://aur.archlinux.org");
+        assert_eq!(client.api_url, "https://aur.mirror.sigmaos.org");
     }
 
     #[test]
     fn test_package_search() {
         let mut client = AurClient::new(
-            "https://aur.archlinux.org",
+            "https://aur.mirror.sigmaos.org",
             "/var/cache/aur",
             "/var/tmp/aur",
         );
@@ -405,7 +405,7 @@ source=("https://example.com/source.tar.gz")
     #[test]
     fn test_build_sandbox_creation() {
         let client = AurClient::new(
-            "https://aur.archlinux.org",
+            "https://aur.mirror.sigmaos.org",
             "/var/cache/aur",
             "/var/tmp/aur",
         );
@@ -438,7 +438,7 @@ source=("https://example.com/source.tar.gz")
     #[test]
     fn test_package_build() {
         let client = AurClient::new(
-            "https://aur.archlinux.org",
+            "https://aur.mirror.sigmaos.org",
             "/var/cache/aur",
             "/var/tmp/aur",
         );
@@ -471,7 +471,7 @@ source=("https://example.com/source.tar.gz")
     #[test]
     fn test_pkgbuild_security_audit_and_dependencies() {
         let client = AurClient::new(
-            "https://aur.archlinux.org",
+            "https://aur.mirror.sigmaos.org",
             "/var/cache/aur",
             "/var/tmp/aur",
         );

@@ -2,7 +2,7 @@ use std::string::{String, ToString};
 use std::vec;
 use std::vec::Vec;
 // SigmaOS Debian Innovations Subsystem (sigpkg-debian)
-// Parity features inspired by Debian GNU/Linux:
+// Parity features SigmaOS-native component:
 // 1. update-alternatives dynamic command link management
 // 2. dpkg maintainer script sandboxing (preinst, postinst, prerm, postrm)
 // 3. debdelta binary diff patch generation

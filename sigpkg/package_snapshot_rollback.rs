@@ -1,5 +1,5 @@
 // SigmaOS Universal Package Snapshot & Rollback Engine
-// Inspired by NixOS generations, openSUSE Snapper Btrfs transaction snapshots, and FreeBSD pkg(8) state recovery
+// SigmaOS-native component
 // - Generation-based package database state snapshotting
 // - Atomic package rollbacks across version updates, removals, and configuration drifts
 // - Snapshot diffing (added, removed, upgraded, or downgraded packages)

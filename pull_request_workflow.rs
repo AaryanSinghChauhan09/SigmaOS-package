@@ -127,40 +127,40 @@ impl PullRequestPackageFormat {
             Self::ClearLinuxSwupdSpec => "Clear Linux Swupd Bundle Spec",
             Self::DebianDeb => "Debian .deb Package",
             Self::FedoraRpm => "Fedora/RHEL .rpm Package",
-            Self::ArchPkgbuild => "Arch Linux PKGBUILD Script",
-            Self::ArchInstallProfile => "Arch Linux archinstall Profile Script",
-            Self::ArchMkinitcpioHook => "Arch Linux mkinitcpio Initramfs Hook",
-            Self::ArchPacmanConfRepo => "Arch Linux pacman.conf Repository Directives",
-            Self::ArchPacmanKeyring => "Arch Linux pacman-key PGP/PQC Keyring Entry",
+            Self::ArchPkgbuild => "SigmaOS PKGBUILD Script",
+            Self::ArchInstallProfile => "SigmaOS archinstall Profile Script",
+            Self::ArchMkinitcpioHook => "SigmaOS mkinitcpio Initramfs Hook",
+            Self::ArchPacmanConfRepo => "SigmaOS pacman.conf Repository Directives",
+            Self::ArchPacmanKeyring => "SigmaOS pacman-key PGP/PQC Keyring Entry",
             Self::ArchAurRpcV5Package => "Arch User Repository (AUR) RPC v5 Metadata",
-            Self::ArchPacstrapRecipe => "Arch Linux pacstrap Chroot Deployment Profile",
-            Self::ArchChrootSpec => "Arch Linux arch-chroot Isolation Specification",
-            Self::ArchAuditVulnerability => "Arch Linux arch-audit Security Vulnerability Record",
-            Self::ArchNamcapLinterReport => "Arch Linux namcap Package Auditor Linter Report",
-            Self::ArchMakepkgConfProfile => "Arch Linux makepkg.conf Compiler Optimization Specs",
-            Self::ArchReflectorMirrorlist => "Arch Linux Reflector Mirrorlist Generator Config",
-            Self::ArchDracutInitramfs => "Arch Linux Dracut Initramfs Image Specification",
-            Self::ArchSystemdBootConfig => "Arch Linux systemd-boot Loader Configuration Entry",
-            Self::ArchPacmanDatabaseDb => "Arch Linux ALPM Local Sync Database DB Files",
-            Self::ArchJournalctlBinaryLog => "Arch Linux systemd Binary Journal Diagnostics Log",
+            Self::ArchPacstrapRecipe => "SigmaOS pacstrap Chroot Deployment Profile",
+            Self::ArchChrootSpec => "SigmaOS arch-chroot Isolation Specification",
+            Self::ArchAuditVulnerability => "SigmaOS arch-audit Security Vulnerability Record",
+            Self::ArchNamcapLinterReport => "SigmaOS namcap Package Auditor Linter Report",
+            Self::ArchMakepkgConfProfile => "SigmaOS makepkg.conf Compiler Optimization Specs",
+            Self::ArchReflectorMirrorlist => "SigmaOS Reflector Mirrorlist Generator Config",
+            Self::ArchDracutInitramfs => "SigmaOS Dracut Initramfs Image Specification",
+            Self::ArchSystemdBootConfig => "SigmaOS systemd-boot Loader Configuration Entry",
+            Self::ArchPacmanDatabaseDb => "SigmaOS ALPM Local Sync Database DB Files",
+            Self::ArchJournalctlBinaryLog => "SigmaOS systemd Binary Journal Diagnostics Log",
             Self::ArchPamUnixSecuritySpec => {
-                "Arch Linux PAM Security Authentication Spec (/etc/pam.d/system-auth)"
+                "SigmaOS PAM Security Authentication Spec (/etc/pam.d/system-auth)"
             }
             Self::ArchLvmVolumeGroupSpec => {
-                "Arch Linux LVM2 Volume Group & LUKS Root Encryption Spec"
+                "SigmaOS LVM2 Volume Group & LUKS Root Encryption Spec"
             }
-            Self::ArchPacmanBinaryTarXz => "Arch Linux Native .pkg.tar.zst Binary Package",
+            Self::ArchPacmanBinaryTarXz => "SigmaOS Native .pkg.tar.zst Binary Package",
             Self::ArchDpllSatDependencyConstraint => {
-                "Arch Linux ALPM Boolean SAT Solver Constraint Matrix"
+                "SigmaOS ALPM Boolean SAT Solver Constraint Matrix"
             }
-            Self::ArchInitServiceUnitSpec => "Arch Linux systemd Service Unit Specification",
+            Self::ArchInitServiceUnitSpec => "SigmaOS systemd Service Unit Specification",
             Self::ArchPamAuthModuleSpec => {
-                "Arch Linux PAM Pluggable Authentication Module Specification"
+                "SigmaOS PAM Pluggable Authentication Module Specification"
             }
             Self::ArchNetworkManagerProfile => {
-                "Arch Linux NetworkManager System Connection Profile"
+                "SigmaOS NetworkManager System Connection Profile"
             }
-            Self::ArchSeccompFilterProfile => "Arch Linux Seccomp BPF System Call Filter Profile",
+            Self::ArchSeccompFilterProfile => "SigmaOS Seccomp BPF System Call Filter Profile",
             Self::AlpineApk => "Alpine Linux .apk Package",
             Self::GentooEbuild => "Gentoo Portage .ebuild Script",
             Self::VoidXbps => "Void Linux XBPS Template",
@@ -434,8 +434,8 @@ impl SovereignPackagePullRequestEngine {
     }
 }
 
-/// Specialized Arch Linux Component PR Gateway Engine
-/// Audits, translates, and merges missing Arch Linux system components directly into SigmaOS
+/// Specialized SigmaOS Component PR Gateway Engine
+/// Audits, translates, and merges missing SigmaOS system components directly into SigmaOS
 #[derive(Debug, Clone)]
 pub struct ArchLinuxComponentPullRequestGatewayEngine {
     pub pr_engine: SovereignPackagePullRequestEngine,
@@ -456,7 +456,7 @@ impl ArchLinuxComponentPullRequestGatewayEngine {
         }
     }
 
-    /// Submits an Arch Linux system component PR
+    /// Submits an SigmaOS system component PR
     pub fn submit_arch_component_pr(
         &mut self,
         author: &str,
@@ -504,8 +504,8 @@ impl ArchLinuxComponentPullRequestGatewayEngine {
     }
 }
 
-/// Sovereign Arch Linux System Parity Pull Request Engine
-/// Manages end-to-end pull request workflows for missing Arch Linux system components
+/// Sovereign SigmaOS System Parity Pull Request Engine
+/// Manages end-to-end pull request workflows for missing SigmaOS system components
 #[derive(Debug, Clone)]
 pub struct ArchLinuxSystemParityPullRequestEngine {
     pub gateway: ArchLinuxComponentPullRequestGatewayEngine,
@@ -528,7 +528,7 @@ impl ArchLinuxSystemParityPullRequestEngine {
         }
     }
 
-    /// Submits a missing Arch Linux system component PR with automated gating
+    /// Submits a missing SigmaOS system component PR with automated gating
     pub fn submit_arch_parity_pr(
         &mut self,
         author: &str,
@@ -709,7 +709,7 @@ mod tests {
                 "pacman-core-repo",
                 "6.1.0",
                 PullRequestPackageFormat::ArchPacmanConfRepo,
-                "[core]\nServer = https://geo.mirror.pkg.archlinux.org/$repo/os/$arch",
+                "[core]\nServer = https://geo.mirror.pkg.mirror.sigmaos.org/$repo/os/$arch",
                 &["pacman"][..],
             ),
             (

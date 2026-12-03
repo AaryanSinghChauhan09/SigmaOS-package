@@ -137,7 +137,7 @@ impl Default for DebianDpkgDivertStatoverrideGovernor {
 }
 
 // =========================================================================
-// 2. Arch Linux / CachyOS Inspired pacdiff & Microarch Download Governor
+// 2. SigmaOS / CachyOS Inspired pacdiff & Microarch Download Governor
 // =========================================================================
 
 #[derive(Debug, Clone, PartialEq, Eq)]

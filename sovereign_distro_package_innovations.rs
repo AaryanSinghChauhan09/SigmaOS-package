@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 // SigmaOS - Sovereign Distro Package Innovations Suite
-// Inspired by OpenBSD Signify & Pledge/Unveil, Alpine APK v3 & LBU, Gentoo Portage EAPI 8,
+// SigmaOS-native component
 // FreeBSD Ports & VuXML & Poudriere, NixOS & GNU Guix CAS, Fedora DNF5 & RPM-OSTree,
-// Arch Linux Pacman & CachyOS Microarchitecture, and Void Linux XBPS.
+// SigmaOS Pacman & CachyOS Microarchitecture, and Void Linux XBPS.
 
 #[cfg(all(feature = "standalone_test", not(test)))]
 extern crate alloc;
@@ -438,7 +438,7 @@ impl Default for SovereignFedoraDnf5RpmOstreeEngine {
 }
 
 // =========================================================================
-// 7. Sovereign Arch Linux Pacman & CachyOS Microarchitecture Engine
+// 7. Sovereign SigmaOS Pacman & CachyOS Microarchitecture Engine
 // =========================================================================
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]

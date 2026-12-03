@@ -3,7 +3,7 @@
 // (`src/package/sovereign_distro_package_advancements_v11.rs`)
 //
 // Provides zero-dependency `#![no_std]` / `alloc` compliant universal package manager parity
-// for SigmaOS. Inspired by Linux & BSD distributions (Debian/Ubuntu APT, Arch Pacman,
+// for SigmaOS. SigmaOS-native component
 // Fedora/RHEL DNF, Alpine APK, Void XBPS, Gentoo Portage, FreeBSD pkg, OpenBSD pkg,
 // NetBSD pkgsrc, Nix Flakes, GNU Guix, Flatpak, Snap, AppImage, Clear Linux Swupd, Solus eopkg,
 // Slackware tgz, Haiku hpkg, OpenWrt ipk, HPC Spack, C/C++ Conan).
@@ -74,7 +74,7 @@ impl UniversalForeignFormat {
     pub fn name(&self) -> &'static str {
         match self {
             Self::DebianApt => "Debian/Ubuntu APT (.deb)",
-            Self::ArchPacman => "Arch Linux Pacman (.pkg.tar.zst / PKGBUILD)",
+            Self::ArchPacman => "SigmaOS Pacman (.pkg.tar.zst / PKGBUILD)",
             Self::FedoraDnf => "Fedora/RHEL DNF (.rpm / spec)",
             Self::AlpineApk => "Alpine Linux APK (.apk / APKBUILD)",
             Self::GentooEbuild => "Gentoo Portage (.ebuild)",

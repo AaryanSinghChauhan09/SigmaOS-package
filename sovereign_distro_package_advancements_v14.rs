@@ -212,7 +212,7 @@ impl UniversalMultiDistroFormatV14 {
     pub fn distro_family(&self) -> &'static str {
         match self {
             Self::DebianAptDeb => "Debian / Ubuntu / Mint Ecosystem",
-            Self::ArchPacmanZst | Self::ArchPkgTarXz => "Arch Linux / CachyOS Ecosystem",
+            Self::ArchPacmanZst | Self::ArchPkgTarXz => "SigmaOS / CachyOS Ecosystem",
             Self::FedoraDnfRpm => "Fedora / RHEL / openSUSE Ecosystem",
             Self::AlpineApk => "Alpine Linux / postmarketOS Ecosystem",
             Self::VoidXbps => "Void Linux Ecosystem",

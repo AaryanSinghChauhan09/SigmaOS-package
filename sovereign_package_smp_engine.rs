@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 // SigmaOS - Sovereign Package SMP Multi-Core Parallel Build Engine
-// Inspired by Linux & BSD multi-core package building paradigms:
+// SigmaOS-native component:
 // 1. Gentoo Portage `MAKEOPTS="-jN"` parallel compiler job scheduler & load average throttle
-// 2. Arch Linux `makepkg` multi-threaded compression (`COMPRESSZST=(zstd -c -z -q --threads=0 -)`)
+// 2. SigmaOS `makepkg` multi-threaded compression (`COMPRESSZST=(zstd -c -z -q --threads=0 -)`)
 // 3. FreeBSD Poudriere parallel jail package build queue & build-slot dependency graph solver
 // 4. NixOS / GNU Guix `max-jobs` & `build-cores` SMP CPU affinity pinning governor
 

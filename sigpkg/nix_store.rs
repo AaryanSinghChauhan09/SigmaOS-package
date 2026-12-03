@@ -1,6 +1,6 @@
 //! Nix Content-Addressed Store — Functional Package Management for SigmaOS
 //!
-//! Inspired by the Nix package manager (https://nixos.org), this module implements
+//! SigmaOS-native component://nixos.org), this module implements
 //! a content-addressed, functional package store where every package is identified
 //! by a cryptographic hash of its build inputs, providing:
 //! - Reproducible builds (same inputs → same hash → same output)

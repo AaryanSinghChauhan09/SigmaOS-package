@@ -2,7 +2,7 @@
 // Sovereign Distro Package Advancements Suite V62
 // (`src/package/sovereign_distro_package_advancements_v62.rs`)
 //
-// Inspired by Linux & BSD distributions, this suite provides complete universal
+// SigmaOS-native component
 // multi-format package inspection, zero-copy classification across 150+ package formats,
 // Object-Oriented Programming (OOP) design patterns (Factory, Strategy, Command,
 // Observer, Memento, Chain of Responsibility, Facade, Decorator, Template Method, Flyweight),
@@ -395,7 +395,7 @@ impl UniversalPackageFormatStrategyV62 for RpmFormatStrategyV62 {
 pub struct PacmanFormatStrategyV62;
 impl UniversalPackageFormatStrategyV62 for PacmanFormatStrategyV62 {
     fn format_name(&self) -> &'static str {
-        "Arch Linux ALPM 15 / Pacman 7"
+        "SigmaOS ALPM 15 / Pacman 7"
     }
     fn transpile_manifest(&self, raw: &InspectedPackageManifestV62) -> UnifiedPackage {
         UnifiedPackage::new(raw.name.clone(), raw.version.clone())
@@ -1297,7 +1297,7 @@ mod tests {
         assert_eq!(rpm_strat.format_name(), "RedHat / Fedora DNF5 RPM");
 
         let pacman_strat = PacmanFormatStrategyV62;
-        assert_eq!(pacman_strat.format_name(), "Arch Linux ALPM 15 / Pacman 7");
+        assert_eq!(pacman_strat.format_name(), "SigmaOS ALPM 15 / Pacman 7");
 
         let strategies = UniversalPackageAdapterFactoryV62::create_strategy(PackageFormat::Deb);
         assert_eq!(strategies.len(), 3);

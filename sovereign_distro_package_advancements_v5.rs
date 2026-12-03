@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // SigmaOS - Sovereign Distro Package Advancements Suite V5
 // Master Linux & BSD distro package parity features:
-// 1. Gentoo Portage & Arch Linux Distro Hardware Microarch Level Auto-Tuner (`SovereignDistroPackageMicroarchAutoTuner`):
+// 1. Gentoo Portage & SigmaOS Distro Hardware Microarch Level Auto-Tuner (`SovereignDistroPackageMicroarchAutoTuner`):
 //    CPU ISA feature detection (x86-64-v1..v4, armv8-a, armv9-a, rv64gc), compiler flags generation (-march=native -O3 -pipe), and microarch repo routing
 // 2. Debian / Ubuntu & Fedora APT/DNF DeltaRPM & Patched Package Reconstitution Engine (`SovereignDeltaPackageReconstitutionEngine`):
 //    VCDIFF/XDELTA patch reconstruction for DeltaRPM (.drpm) and Debian .deb delta patches with SHA-256 byte validation

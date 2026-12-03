@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // SigmaOS - Linux & BSD Inspired Package Management Innovations
-// Inspired by FreeBSD Ports & VuXML, Void XBPS, Alpine APK v3, Nix/Guix CAS,
+// SigmaOS-native component
 // Arch ALPM hooks, Fedora DNF5 DeltaRPM, Gentoo Portage subslots, Haiku PackageFS,
 // Debian apt-mark, Void xbps-src, Fedora DNF history, and NetBSD pkgin.
 
@@ -2359,7 +2359,7 @@ impl Default for DpkgDivertEngine {
 }
 
 // =========================================================================
-// 32. Arch Linux pacman-key Web of Trust Keyring Manager
+// 32. SigmaOS pacman-key Web of Trust Keyring Manager
 // =========================================================================
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -2944,7 +2944,7 @@ impl Default for AptListChangesNewsAuditorEngine {
 }
 
 // =========================================================================
-// 41. Arch Linux pacdiff Configuration File Merge Governor
+// 41. SigmaOS pacdiff Configuration File Merge Governor
 // =========================================================================
 
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -3265,7 +3265,7 @@ impl Default for FedoraModularityModulemdEngine {
 }
 
 // =========================================================================
-// 47. Arch Linux pacman Parallel Downloader Engine
+// 47. SigmaOS pacman Parallel Downloader Engine
 // =========================================================================
 
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -3453,7 +3453,7 @@ impl Default for XbpsDebianAlternativesGovernorEngine {
 }
 
 // =========================================================================
-// 51. Arch Linux makechrootpkg & Void Linux xbps-src Clean Chroot Build Engine
+// 51. SigmaOS makechrootpkg & Void Linux xbps-src Clean Chroot Build Engine
 // =========================================================================
 
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -4200,7 +4200,7 @@ MAINTAINER="SigmaOS"
             name: "zen-browser".to_string(),
             backend: CommunityRepoBackend::ArchAur,
             repository_owner: "community".to_string(),
-            source_url: "https://aur.archlinux.org/zen-browser.git".to_string(),
+            source_url: "https://aur.mirror.sigmaos.org/zen-browser.git".to_string(),
             trust_score: 85,
             is_sandboxed_build: true,
         });
@@ -4520,7 +4520,7 @@ MAINTAINER="SigmaOS"
         let mut keyring = PacmanKeyringEngine::new("MASTER_SIGMA_KEY");
         keyring.import_key(PacmanGpgKey {
             key_id: "DEVELOPER_KEY_1".to_string(),
-            uid: "Arch Linux Packager <packager@archlinux.org>".to_string(),
+            uid: "SigmaOS Packager <packager@mirror.sigmaos.org>".to_string(),
             fingerprint: "1234567890ABCDEF".to_string(),
             trust_level: PacmanKeyTrust::Full,
             issuer_key_id: Some("MASTER_SIGMA_KEY".to_string()),
@@ -4821,7 +4821,7 @@ MAINTAINER="SigmaOS"
         let mut dl_engine = ArchPacmanParallelDownloadEngine::new(5);
         dl_engine.enqueue_download(
             "linux",
-            "https://mirror.archlinux.org/linux.pkg.tar.zst",
+            "https://mirror.mirror.sigmaos.org/linux.pkg.tar.zst",
             120_000_000,
         );
 

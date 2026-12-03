@@ -3,7 +3,7 @@ use std::string::String;
 use std::vec::Vec;
 // SigmaOS APT (Advanced Package Tool) Implementation
 // Implements Debian-style package management for SigmaOS
-// Inspired by Debian's APT for advanced package operations
+// SigmaOS-native component's APT for advanced package operations
 
 /// APT error types
 #[derive(Debug, Clone)]

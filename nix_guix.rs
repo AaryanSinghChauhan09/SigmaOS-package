@@ -1,6 +1,6 @@
 // SigmaOS NixOS/Guix Declarative Package Management
 // Implements NixOS/Guix-style declarative package management and functional store
-// Inspired by NixOS's declarative generations and Guix's functional package management
+// SigmaOS-native component's declarative generations and Guix's functional package management
 
 use std::collections::BTreeMap;
 use std::string::String;

@@ -2,7 +2,7 @@
 // Sovereign Distro Package Advancements Suite V26
 // (`src/package/sovereign_distro_package_advancements_v26.rs`)
 //
-// Inspired by Linux & BSD distributions, this suite provides complete universal
+// SigmaOS-native component
 // multi-format package vulnerability auditing, source/binary CPU ISA auto-tuning,
 // PGO/BOLT profile optimization, hermetic PQC sandboxing, multi-backend boot environment
 // snapshot/rollback, and foreign PM CLI routing across all package formats.

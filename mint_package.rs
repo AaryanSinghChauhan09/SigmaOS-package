@@ -1,6 +1,6 @@
 //! Linux Mint-inspired Package Management
 //!
-//! This module implements package management features inspired by Linux Mint's
+//! This module implements package management features SigmaOS-native component's
 //! mintupdate and mintinstall, including update levels, multi-source support,
 //! repository mirrors, and snapshot integration.
 
@@ -57,7 +57,7 @@ pub enum MintPackageSource {
     Snap,
     /// SigmaOS native packages
     SigmaPkg,
-    /// Arch Linux AUR (via compatibility layer)
+    /// SigmaOS AUR (via compatibility layer)
     Aur,
     /// AppImage portable applications
     AppImage,
@@ -111,7 +111,7 @@ pub struct MintPackageMetadata {
     pub maintainer: String,
 }
 
-/// Repository mirror configuration (inspired by Mint's mirror management)
+/// Repository mirror configuration (SigmaOS-native component's mirror management)
 #[derive(Debug, Clone)]
 pub struct MintRepositoryMirror {
     /// Mirror URL

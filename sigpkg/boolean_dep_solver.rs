@@ -209,7 +209,7 @@ impl PackageUniverse {
 /// SigmaOS Boolean Dependency Expression Solver
 ///
 /// Resolves boolean package dependency expressions against a PackageUniverse.
-/// Inspired by Gentoo Portage's dep resolver and APT's boolean solver.
+/// SigmaOS-native component's dep resolver and APT's boolean solver.
 pub struct BooleanDepSolver {
     /// The universe of available packages
     pub universe: PackageUniverse,

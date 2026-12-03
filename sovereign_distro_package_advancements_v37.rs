@@ -2,7 +2,7 @@
 // Sovereign Distro Package Advancements Suite V37
 // (`src/package/sovereign_distro_package_advancements_v37.rs`)
 //
-// Inspired by Linux & BSD distributions, this suite provides complete universal
+// SigmaOS-native component
 // multi-format package inspection, zero-copy classification, scriptlet & post-install system trigger sandboxing,
 // SAT DPLL dependency resolution with canonical `sovereign-*` system package remapping,
 // multi-sandbox security isolation (Landlock v5, Pledge/Unveil, Capsicum, macOS App Sandbox),

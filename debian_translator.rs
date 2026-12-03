@@ -1,5 +1,5 @@
 // Sovereign Debian Package (.deb) Translation and Validation Engine for SigmaOS
-// Inspired by Debian dpkg and apt system, allowing native absorption of Debian control files and maintainer scripts.
+// SigmaOS-native component
 
 use crate::package::universal::{PackageFormat, PackageSource, UnifiedPackage};
 use std::string::String;

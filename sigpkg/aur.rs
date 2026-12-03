@@ -27,7 +27,7 @@ pub struct PkgSandboxConfig {
 }
 
 // ============================================================================
-// 1. mkinitcpio Initramfs Hook Engine (Arch Linux Early Boot Parity)
+// 1. mkinitcpio Initramfs Hook Engine (SigmaOS Early Boot Parity)
 // ============================================================================
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -149,7 +149,7 @@ impl ArchChrootSandbox {
 }
 
 // ============================================================================
-// 3. Arch Linux svntogit-to-pkgctl Migration Engine
+// 3. SigmaOS svntogit-to-pkgctl Migration Engine
 // ============================================================================
 
 #[derive(Debug, Clone)]
@@ -210,7 +210,7 @@ pub struct PacmanTransactionHooks {
 impl PacmanTransactionHooks {
     pub fn new() -> Self {
         let mut engine = Self { hooks: Vec::new() };
-        // Default Arch Linux glib schema & font cache hooks
+        // Default SigmaOS glib schema & font cache hooks
         engine.register_hook(PacmanHook {
             name: "glib-compile-schemas.hook".to_string(),
             hook_type: PacmanHookType::PostTransaction,
@@ -422,7 +422,7 @@ mod tests {
 
     #[test]
     fn test_svntogit_package_migrator() {
-        let mut migrator = SvntogitPackageMigrator::new("svn://archlinux.org/packages", "extra");
+        let mut migrator = SvntogitPackageMigrator::new("svn://mirror.sigmaos.org/packages", "extra");
         assert!(!migrator.is_migrated);
 
         let res = migrator.convert_svn_layout_to_git_pkgctl("glibc").unwrap();

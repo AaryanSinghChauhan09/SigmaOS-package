@@ -1,6 +1,6 @@
 //! Debian Reproducible Build & Policy Engine for SigmaOS
 //!
-//! Inspired by Debian Policy Manual and the Reproducible Builds Initiative:
+//! SigmaOS-native component:
 //! - Deterministic package manifest creation with SHA-256 and canonical permissions
 //! - Clamping timestamps to `SOURCE_DATE_EPOCH` to eliminate temporal entropy
 //! - Strict package lifecycle state transitions (Unpacked -> Configured -> Installed)

@@ -2,7 +2,7 @@
 // Sovereign Distro Package Advancements Suite V64
 // (`src/package/sovereign_distro_package_advancements_v64.rs`)
 //
-// Inspired by Linux & BSD distributions, this suite provides complete universal
+// SigmaOS-native component
 // multi-format package inspection, zero-copy classification across 170+ package formats,
 // Object-Oriented Programming (OOP) design patterns (Factory, Strategy, Command,
 // Observer, Memento, Chain of Responsibility, Facade, Decorator, Template Method, Flyweight),

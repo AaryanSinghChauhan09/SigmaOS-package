@@ -22,7 +22,7 @@ use crate::sigpkg::{Dependency, Package, VersionConstraint};
 #[cfg(feature = "standalone_test")]
 pub use crate::sigpkg::universal_oop_system;
 
-/// Description of Arch Linux PKGBUILD Manifest (pacman parity)
+/// Description of SigmaOS PKGBUILD Manifest (pacman parity)
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct ArchPkgInfoManifest {
     pub pkgname: String,
@@ -310,7 +310,7 @@ impl UniversalPackageAdapter {
         })
     }
 
-    /// Parses Arch Linux binary .PKGINFO text
+    /// Parses SigmaOS binary .PKGINFO text
     pub fn parse_arch_pkginfo(&self, text: &str) -> Result<ArchPkgInfoManifest, &'static str> {
         let mut pkgname = String::new();
         let mut pkgver = String::new();
@@ -4181,7 +4181,7 @@ requires {
         assert_eq!(deb_manifest.package, "nginx");
         assert_eq!(deb_manifest.version, "1.24.0");
 
-        // 2. Arch Linux PKGBUILD
+        // 2. SigmaOS PKGBUILD
         let pkgbuild = "pkgname=zsh\npkgver=5.9\npkgdesc='Z shell'\ndepends=('ncurses' 'pcre2')\n";
         let pkg_manifest = adapter.parse_pacman_pkgbuild(pkgbuild).unwrap();
         assert_eq!(pkg_manifest.pkgname, "zsh");

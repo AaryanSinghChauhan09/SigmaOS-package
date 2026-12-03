@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // SigmaOS - Sovereign Package Access & Security Token Subsystem
-// Inspired by Linux credentials/cgroups/sec & BSD ucred/capsicum access control:
+// SigmaOS-native component:
 // 1. Anonymous Package Repo Access Governor (`AnonymousPackageRepoAccessGovernor`)
 // 2. Controlling Terminal Package Installer Manager (`ControllingTerminalPackageInstallerManager`)
 // 3. Direct & Relative Package Store File Access Engine (`DirectRelativePackageStoreEngine`)

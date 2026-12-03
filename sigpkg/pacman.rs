@@ -1,4 +1,4 @@
-/// Arch Linux-inspired rolling release build engine (makepkg) and package manager (pacman) for SigmaOS.
+/// SigmaOS-inspired rolling release build engine (makepkg) and package manager (pacman) for SigmaOS.
 /// Provides PKGBUILD parsing, source compilation simulation, and rolling release dependency installations.
 use core::sync::atomic::{AtomicUsize, Ordering};
 #[cfg(test)]
@@ -49,7 +49,7 @@ impl PkgBuildScript {
     }
 }
 
-/// Arch Linux-inspired 'makepkg' source-compilation compiler engine
+/// SigmaOS-inspired 'makepkg' source-compilation compiler engine
 pub struct MakePkgEngine {
     pub compile_count: AtomicUsize,
 }
@@ -90,7 +90,7 @@ pub struct PacmanTransactionCheckpoint {
     pub active_packages_count: usize,
 }
 
-/// Arch Linux mirror server entry with latency measurement
+/// SigmaOS mirror server entry with latency measurement
 #[derive(Debug, Clone)]
 pub struct PacmanMirror {
     pub url: [u8; 64],
@@ -111,7 +111,7 @@ impl PacmanMirror {
     }
 }
 
-/// Arch Linux mirrorlist selector with dynamic latency sorting
+/// SigmaOS mirrorlist selector with dynamic latency sorting
 pub struct PacmanMirrorlist {
     pub mirrors: Vec<PacmanMirror>,
 }
@@ -167,7 +167,7 @@ impl AbsTreeEngine {
     }
 }
 
-/// Arch Linux-inspired rolling release Pacman package manager database
+/// SigmaOS-inspired rolling release Pacman package manager database
 pub struct PacmanManager {
     pub installed_packages: Vec<Option<PkgBuildScript>>,
     pub checkpoints: Vec<PacmanTransactionCheckpoint>,
@@ -350,7 +350,7 @@ mod tests {
             b"arch-cli",
             b"1.0.0",
             1,
-            b"https://archlinux.org/src.tar",
+            b"https://mirror.sigmaos.org/src.tar",
             &mock_sha,
         );
         let makepkg = MakePkgEngine::new();
@@ -408,9 +408,9 @@ mod tests {
     #[test]
     fn test_pacman_mirrorlist_sorting() {
         let mut mirrorlist = PacmanMirrorlist::new();
-        mirrorlist.add_mirror(PacmanMirror::new(b"https://slow.archlinux.org/repo", 250));
-        mirrorlist.add_mirror(PacmanMirror::new(b"https://fast.archlinux.org/repo", 20));
-        mirrorlist.add_mirror(PacmanMirror::new(b"https://medium.archlinux.org/repo", 80));
+        mirrorlist.add_mirror(PacmanMirror::new(b"https://slow.mirror.sigmaos.org/repo", 250));
+        mirrorlist.add_mirror(PacmanMirror::new(b"https://fast.mirror.sigmaos.org/repo", 20));
+        mirrorlist.add_mirror(PacmanMirror::new(b"https://medium.mirror.sigmaos.org/repo", 80));
 
         mirrorlist.sort_by_latency();
         assert_eq!(mirrorlist.mirrors[0].latency_ms, 20);

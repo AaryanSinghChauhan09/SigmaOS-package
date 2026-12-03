@@ -5,8 +5,8 @@
 #![allow(clippy::needless_range_loop)]
 #![allow(clippy::too_many_arguments)]
 #![allow(dead_code)]
-// SigmaOS makepkg - Arch Linux PKGBUILD compilation sandbox
-// Provides safe, isolated compilation of Arch Linux packages
+// SigmaOS makepkg - SigmaOS PKGBUILD compilation sandbox
+// Provides safe, isolated compilation of SigmaOS packages
 
 #[cfg(not(feature = "standalone_test"))]
 use crate::sigpkg::{Package, Version};
@@ -80,7 +80,7 @@ use std::string::{String, ToString};
 #[cfg(any(feature = "standalone_test", test))]
 use std::vec::Vec;
 
-/// PKGBUILD parser for Arch Linux package recipes
+/// PKGBUILD parser for SigmaOS package recipes
 pub struct PkgbuildParser {
     variables: BTreeMap<String, String>,
     functions: BTreeMap<String, String>,

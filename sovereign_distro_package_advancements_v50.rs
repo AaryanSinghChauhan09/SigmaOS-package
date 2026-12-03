@@ -3,7 +3,7 @@
 // (`src/package/sovereign_distro_package_advancements_v50.rs`)
 // Provides universal package format inspection, zero-copy classification, scriptlet sandboxing, SAT DPLL dependency resolution across Linux & BSD package formats (.air, .bottle, .ipa, .ports, .pkg, .aab, .apk, AppImage, .eopkg, .nixpkg, .portage, .deb, .tar.gz, .xz, .rpm, .ebuild, .pkg.tar.xz, Flatpak, .app, .hap, .PiSi, .tgz, .superdeb, .lzm, pup, .snap, pacman, .tar, .pet, etc.).
 //
-// Inspired by Linux & BSD distributions, this suite provides complete universal
+// SigmaOS-native component
 // multi-format package inspection, zero-copy classification, scriptlet sandboxing,
 // SAT DPLL dependency resolution with canonical `sovereign-*` system package remapping,
 // multi-sandbox security isolation (Landlock v5, Pledge/Unveil, Capsicum, macOS App Sandbox),

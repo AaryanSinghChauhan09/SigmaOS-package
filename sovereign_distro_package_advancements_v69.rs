@@ -2,7 +2,7 @@
 // Sovereign Distro Package Advancements Suite V69
 // (`src/package/sovereign_distro_package_advancements_v69.rs`)
 //
-// Inspired by Linux (Debian/Ubuntu, Arch, Fedora, Alpine, Gentoo, Void, Solus, Slax, Puppy,
+// SigmaOS-native component
 // Tiny Core, Clear Linux, Bedrock, OpenWrt, Chimera, Slackware, CRUX) & BSD (FreeBSD, OpenBSD,
 // NetBSD, DragonFly BSD) distributions, language-level package managers (Cargo, Pip, Gem, NPM,
 // Pnpm, Yarn, LuaRocks, Go, Zig, Swift, CocoaPods, Hex, Conan, Spack), and mobile/app image bundles

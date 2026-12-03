@@ -12,7 +12,7 @@ use std::string::{String, ToString};
 use std::vec;
 use std::vec::Vec;
 
-/// Repository release channels inspired by Debian / Fedora / Arch Linux
+/// Repository release channels SigmaOS-native component
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub enum RepositoryChannel {
     Stable,
@@ -86,7 +86,7 @@ impl RepositorySignatureVerifier {
     }
 }
 
-/// Arch Linux rankmirrors / Reflector inspired mirror health tracker and failover engine
+/// SigmaOS rankmirrors / Reflector inspired mirror health tracker and failover engine
 #[derive(Debug, Clone)]
 pub struct MirrorHealthTracker {
     pub mirror_url: String,

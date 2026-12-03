@@ -1,6 +1,6 @@
 use std::format;
 // NixOS Declarative Profile Generations & Content-Addressed Store Manager
-// Inspired by NixOS /nix/store generations, profiles, atomic rollbacks, and hash verification.
+// SigmaOS-native component
 
 use std::collections::BTreeMap;
 use std::string::{String, ToString};

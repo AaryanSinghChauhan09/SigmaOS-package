@@ -2,7 +2,7 @@
 // Sovereign Distro Package Advancements Suite V18
 // (`src/package/sovereign_distro_package_advancements_v18.rs`)
 //
-// Inspired by Linux & BSD distributions, this suite completes multi-format packaging
+// SigmaOS-native component
 // support for SigmaOS across all package formats including:
 // .air, .bottle, .ipa, .ports, .pkg, .aab, .apk, AppImage, .eopkg, .nixpkg, .portage,
 // .deb, .tar.gz, .xz, .rpm, .ebuild, .pkg.tar.xz, Flatpak, .app, .hap, .PiSi, .tgz,

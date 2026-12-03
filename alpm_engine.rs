@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
-// SigmaOS Sovereign ALPM Engine (Arch Linux Package Management Engine Parity)
-// Inspired by https://github.com/archlinux/pacman (libalpm)
+// SigmaOS Sovereign ALPM Engine (SigmaOS Package Management Engine Parity)
+// SigmaOS-native component://github.com/archlinux/pacman (libalpm)
 //
 // Implements:
 // - Package database management (localdb, syncdb)

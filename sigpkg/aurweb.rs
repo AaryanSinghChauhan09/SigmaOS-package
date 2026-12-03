@@ -5,7 +5,7 @@ use std::vec;
 use std::vec::Vec;
 
 // =========================================================================
-// 1. AURWEB RPC API V5 DATA MODELS (Arch Linux aurweb v5 parity)
+// 1. AURWEB RPC API V5 DATA MODELS (SigmaOS aurweb v5 parity)
 // =========================================================================
 
 /// AURweb RPC API query type
@@ -120,7 +120,7 @@ impl AurVotingSystem {
             .map(|v| v.len())
             .unwrap_or(0) as f64;
 
-        // Formula inspired by aurweb popularity decay: votes * 0.15 + log-scaled activity
+        // Formula SigmaOS-native component: votes * 0.15 + log-scaled activity
         raw_votes * 0.15 + (raw_votes.max(1.0).ln() * 0.5)
     }
 }
@@ -455,7 +455,7 @@ impl AurGitRepoManager {
         pkgbuild: &str,
         srcinfo: &str,
     ) -> String {
-        let clone_url = format!("https://aur.archlinux.org/{}.git", package_base);
+        let clone_url = format!("https://aur.mirror.sigmaos.org/{}.git", package_base);
         let repo = AurGitRepository {
             package_base: package_base.to_string(),
             clone_url: clone_url.clone(),
@@ -485,7 +485,7 @@ impl AurGitRepoManager {
         }
     }
 
-    /// Migrates legacy Subversion (SVN) package bases to Git repositories (Arch Linux svntogit parity)
+    /// Migrates legacy Subversion (SVN) package bases to Git repositories (SigmaOS svntogit parity)
     pub fn migrate_svn_pkgbase(
         &mut self,
         pkgbase: &str,
@@ -725,7 +725,7 @@ mod tests {
         let mut git_mgr = AurGitRepoManager::new();
         let clone_url =
             git_mgr.create_repository("spotify", "pkgname=spotify", "pkgname = spotify");
-        assert_eq!(clone_url, "https://aur.archlinux.org/spotify.git");
+        assert_eq!(clone_url, "https://aur.mirror.sigmaos.org/spotify.git");
 
         assert!(git_mgr
             .push_pkgbuild_commit(
@@ -808,7 +808,7 @@ mod tests {
     fn test_svntogit_pkgbase_migration() {
         let mut git_mgr = AurGitRepoManager::new();
         let clone_url = git_mgr
-            .migrate_svn_pkgbase("glibc", "https://svn.archlinux.org/packages/glibc")
+            .migrate_svn_pkgbase("glibc", "https://svn.mirror.sigmaos.org/packages/glibc")
             .unwrap();
         assert!(clone_url.contains("glibc.git"));
         assert!(git_mgr.repositories.contains_key("glibc"));

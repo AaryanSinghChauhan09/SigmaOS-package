@@ -1,6 +1,6 @@
 // SigmaOS DNF (Dandified YUM) Implementation
 // Implements Fedora-style package management for SigmaOS
-// Inspired by Fedora's DNF for modern package operations
+// SigmaOS-native component's DNF for modern package operations
 
 extern crate alloc;
 

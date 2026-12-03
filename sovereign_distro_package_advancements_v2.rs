@@ -35,7 +35,7 @@ use crate::package::universal::UnifiedPackage;
 pub use super::universal::{PackageError, PackageFormat, UnifiedPackage};
 
 // =========================================================================
-// 1. Sovereign Arch Linux / CachyOS Pacdiff & Microarch Engine
+// 1. Sovereign SigmaOS / CachyOS Pacdiff & Microarch Engine
 // =========================================================================
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]

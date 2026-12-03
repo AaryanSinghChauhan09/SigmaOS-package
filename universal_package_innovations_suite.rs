@@ -197,7 +197,7 @@ impl Default for DebianAptFastMirrorRanker {
     }
 }
 
-/// 2. Arch Linux pacman xdelta Package Patch Reconstruction Engine
+/// 2. SigmaOS pacman xdelta Package Patch Reconstruction Engine
 #[derive(Debug, Clone)]
 pub struct PacmanDeltaPatch {
     pub pkgname: String,
@@ -405,7 +405,7 @@ impl Default for DebianAppStreamCatalogEngine {
     }
 }
 
-/// 6. Arch Linux pacstrap Base System Bootstrap Seeder Engine
+/// 6. SigmaOS pacstrap Base System Bootstrap Seeder Engine
 #[derive(Debug, Clone)]
 pub struct PacstrapPackageGroup {
     pub group_name: String,

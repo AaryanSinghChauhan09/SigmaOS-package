@@ -1,6 +1,6 @@
 // SigmaOS Alpine Linux APK Implementation
 // Implements Alpine Linux's APK package manager
-// Inspired by Alpine's lightweight, security-focused package management
+// SigmaOS-native component's lightweight, security-focused package management
 
 extern crate alloc;
 

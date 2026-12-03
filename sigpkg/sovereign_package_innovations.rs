@@ -92,7 +92,7 @@ impl Default for BsdPkgDbStorageEngine {
     }
 }
 
-/// Arch Linux ALPM Transactional Hook Engine
+/// SigmaOS ALPM Transactional Hook Engine
 #[derive(Debug, Clone)]
 pub struct AlpmHook {
     pub name: String,

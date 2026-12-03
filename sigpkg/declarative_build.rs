@@ -284,7 +284,7 @@ impl ReproducibleBuildDiffInspector {
     }
 }
 
-/// Arch Linux `repro-check` & `.BUILDINFO` Inspector
+/// SigmaOS `repro-check` & `.BUILDINFO` Inspector
 #[derive(Debug, Clone)]
 pub struct ArchLinuxReproBuildInspector {
     pub pkgname: String,

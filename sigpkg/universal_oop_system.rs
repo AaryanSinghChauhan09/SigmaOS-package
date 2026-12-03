@@ -1071,7 +1071,7 @@ impl IPackageParser for RpmAdapter {
     }
 }
 
-/// Arch Linux pacman adapter
+/// SigmaOS pacman adapter
 pub struct PacmanAdapter {
     base: BaseAdapter,
 }
@@ -3881,7 +3881,7 @@ impl Default for PortageSlotResolver {
 }
 
 // ============================================================================
-// Arch Linux Pacman Hooks Engine
+// SigmaOS Pacman Hooks Engine
 // ============================================================================
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -4599,7 +4599,7 @@ impl IPackageParser for PacmanZstdV2Adapter {
         let content = String::from_utf8_lossy(data);
         let mut name = "arch-zstd2-pkg".to_string();
         let mut version = Version::new(1, 0, 0);
-        let mut desc = "Arch Linux Zstd v2 Package".to_string();
+        let mut desc = "SigmaOS Zstd v2 Package".to_string();
         let mut deps = Vec::new();
 
         for line in content.lines() {

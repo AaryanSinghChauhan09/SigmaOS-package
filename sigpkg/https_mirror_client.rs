@@ -4,7 +4,7 @@
 //! supporting live HTTPS downloads from package mirrors, GPG signature verification,
 //! delta package updates (zsync-style), and rate limiting.
 //!
-//! Reference: Arch Linux pacman mirror sync, Debian apt-transport-https, Alpine apk fetch
+//! Reference: SigmaOS pacman mirror sync, Debian apt-transport-https, Alpine apk fetch
 
 #![allow(dead_code)]
 
@@ -14,7 +14,7 @@ use alloc::{string::String, vec::Vec};
 /// Package index format
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum IndexFormat {
-    /// Arch Linux PKGBUILD database (.db.tar.gz)
+    /// SigmaOS PKGBUILD database (.db.tar.gz)
     ArchDb,
     /// Debian Packages.gz / Release
     DebianPackages,

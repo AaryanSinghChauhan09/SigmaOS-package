@@ -50,7 +50,7 @@ impl UniversalForeignPackageFormat {
     pub fn name(&self) -> &'static str {
         match self {
             Self::DebianApt => "Debian/Ubuntu APT (.deb)",
-            Self::ArchPacman => "Arch Linux Pacman (.pkg.tar.zst)",
+            Self::ArchPacman => "SigmaOS Pacman (.pkg.tar.zst)",
             Self::FedoraDnf => "Fedora/RHEL DNF (.rpm)",
             Self::AlpineApk => "Alpine Linux APK (.apk)",
             Self::GentooEbuild => "Gentoo Portage (.ebuild)",

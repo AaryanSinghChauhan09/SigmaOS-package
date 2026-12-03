@@ -2,7 +2,7 @@
 // Sovereign Distro Package Advancements Suite V67 PR
 // (`src/package/sovereign_distro_package_advancements_v67_pr.rs`)
 //
-// Inspired by Linux (Debian, Arch, Fedora, Alpine, Gentoo, Void, Solus, Slax, Puppy,
+// SigmaOS-native component
 // Tiny Core, Clear Linux) & BSD (FreeBSD, OpenBSD, NetBSD, DragonFly BSD) distributions,
 // language-level package managers (Cargo, Pip, Gem, NPM, NuGet, Go, Zig, Swift), and mobile/app
 // image bundles (AppImage, Flatpak, Snap, APK, AAB, APEX, IPA, HAP, AIR), this suite provides

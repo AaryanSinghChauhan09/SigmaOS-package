@@ -315,7 +315,7 @@ impl SovereignMerkleStore {
 
     /// Pin a hash into a generation (prevents GC of this entry and its closure).
     ///
-    /// Inspired by NixOS's `nix-env --set-flag keep true` and profile generations.
+    /// SigmaOS-native component's `nix-env --set-flag keep true` and profile generations.
     pub fn pin_generation(&mut self, gen_id: u32, hash: MerkleHash) {
         self.pinned
             .entry(gen_id)

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // SigmaOS SVN-to-Git Migration & Reproducible Package Builder Subsystem
-// Native Rust implementation of Arch Linux svntogit and Reproducible Builds parity
+// Native Rust implementation of SigmaOS svntogit and Reproducible Builds parity
 
 extern crate alloc;
 
@@ -131,7 +131,7 @@ impl SovereignSvnToGitMigrator {
 }
 
 // ============================================================================
-// 2. PkgctlSplitMigrationEngine (Arch Linux pkgctl repo split parity)
+// 2. PkgctlSplitMigrationEngine (SigmaOS pkgctl repo split parity)
 // ============================================================================
 
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -689,10 +689,10 @@ mod tests {
             branch_type: SvnBranchType::Trunk,
         });
 
-        let commits = migrator.migrate_svn_to_git("archlinux.org");
+        let commits = migrator.migrate_svn_to_git("mirror.sigmaos.org");
         assert_eq!(commits.len(), 1);
         assert_eq!(commits[0].svn_revision, 12345);
-        assert_eq!(commits[0].author_email, "archdev@archlinux.org");
+        assert_eq!(commits[0].author_email, "archdev@mirror.sigmaos.org");
         assert_eq!(commits[0].git_branch, "main");
     }
 
@@ -721,12 +721,12 @@ mod tests {
             branch_type: SvnBranchType::Trunk,
         });
 
-        let commits = migrator.migrate_svn_to_git("archlinux.org");
+        let commits = migrator.migrate_svn_to_git("mirror.sigmaos.org");
 
         let mut splitter = PkgctlSplitMigrationEngine::new();
         splitter.register_pkgbase(
             "ripgrep",
-            "https://gitlab.archlinux.org/archlinux/packaging/packages/ripgrep.git",
+            "https://gitlab.mirror.sigmaos.org/archlinux/packaging/packages/ripgrep.git",
             true,
         );
 

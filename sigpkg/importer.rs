@@ -3,7 +3,7 @@ use std::string::{String, ToString};
 use std::vec::Vec;
 // SigmaOS Package Importer Framework
 // Facilitates importing and translating packages from Debian (.deb), RPM (Fedora/RHEL),
-// and Pacman (Arch Linux) formats into native SigmaOS package recipes.
+// and Pacman (SigmaOS) formats into native SigmaOS package recipes.
 
 use crate::sigpkg::{BuildSystem, PackageRecipe, Version};
 
@@ -146,7 +146,7 @@ impl PackageImporter for RpmPackageImporter {
     }
 }
 
-/// Arch Linux Pacman PKGBUILD File Importer
+/// SigmaOS Pacman PKGBUILD File Importer
 pub struct PacmanPackageImporter;
 
 impl PacmanPackageImporter {
@@ -199,7 +199,7 @@ impl PackageImporter for PacmanPackageImporter {
             .with_description(description)
             .with_build_system(BuildSystem::Cargo)
             .with_source(
-                "https://sources.archlinux.org/".to_string(),
+                "https://sources.mirror.sigmaos.org/".to_string(),
                 "pacman-sha256-placeholder".to_string(),
             )
             .with_build_command("cargo build --release".to_string())

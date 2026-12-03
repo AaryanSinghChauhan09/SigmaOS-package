@@ -193,7 +193,7 @@ impl ReleaseLifecycleMeta {
     }
 }
 
-/// Arch Linux Rolling Release Warning & News Notice
+/// SigmaOS Rolling Release Warning & News Notice
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct RollingReleaseNewsNotice {
     pub id: String,

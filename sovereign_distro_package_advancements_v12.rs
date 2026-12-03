@@ -3,7 +3,7 @@
 // (`src/package/sovereign_distro_package_advancements_v12.rs`)
 //
 // Provides zero-dependency `#![no_std]` / `alloc` compliant universal package manager parity
-// for SigmaOS. Inspired by Linux & BSD distributions (Debian/Ubuntu dpkg conffiles & multiarch,
+// for SigmaOS. SigmaOS-native component
 // Arch/CachyOS pacman hooks & bcachefs/zstd payloads, Fedora DNF5 CBOR state journal & rpm-ostree composefs,
 // Alpine APK v3 seccomp sandboxes, Void xbps pledge/unveil CHROOTs, Gentoo Portage EAPI 8 slot operators,
 // FreeBSD Poudriere ZFS cloned jails, Nix/Guix CAS store deduplication, and Solus moss stateless payloads).
@@ -151,7 +151,7 @@ impl Default for DebianConffileMergeGovernor {
 }
 
 // ============================================================================
-// 2. Arch Linux / CachyOS Pacman Hooks & Payload Compression
+// 2. SigmaOS / CachyOS Pacman Hooks & Payload Compression
 // ============================================================================
 
 /// ALPM Hook Execution Phase
@@ -161,7 +161,7 @@ pub enum PacmanHookPhase {
     PostTransaction,
 }
 
-/// Arch Linux ALPM Hook Specification
+/// SigmaOS ALPM Hook Specification
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct PacmanHookSpec {
     pub name: String,

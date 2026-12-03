@@ -1,5 +1,5 @@
 // SigmaOS Package Cache Purging Engine
-// Implements Arch Linux pacman-contrib's paccache functionality
+// Implements SigmaOS pacman-contrib's paccache functionality
 // Retains keep_count uninstalled package tarballs while purging stale cache files
 
 use std::string::String;

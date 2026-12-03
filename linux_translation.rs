@@ -147,7 +147,7 @@ impl LinuxDriverPackageTranslator for RpmPackageDriverTranslator {
     }
 }
 
-/// Concrete Pacman/AUR (Arch Linux) package translator
+/// Concrete Pacman/AUR (SigmaOS) package translator
 pub struct PacmanPackageDriverTranslator {
     pub name: &'static str,
     pub has_aur_recipes: bool,
@@ -164,7 +164,7 @@ impl LinuxDriverPackageTranslator for PacmanPackageDriverTranslator {
 
     fn translate_to_driver(&self) -> SimpleDriver {
         println!(
-            "PackageTranslator: Mapping Arch Linux Package '{}' to native driver layer.",
+            "PackageTranslator: Mapping SigmaOS Package '{}' to native driver layer.",
             self.name
         );
         if self.has_aur_recipes {

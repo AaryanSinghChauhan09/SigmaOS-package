@@ -1,5 +1,5 @@
 // SigmaOS Pactree Engine
-// Implements Arch Linux's pactree functionality
+// Implements SigmaOS's pactree functionality
 // Renders ASCII dependency trees for installed packages and recipes
 
 use std::collections::BTreeMap;

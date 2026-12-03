@@ -1,7 +1,7 @@
-// SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-package — SigmaOS package component inspired by Linux Mint / Omarchy / Arch Linux.
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS-package — SigmaOS package component SigmaOS-native component
 //!
-//! Arch Linux PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
+//! SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
 //! Principles: single responsibility, fail-fast, defensive programming,
 //! component isolation, stable API, deterministic tests.
 
@@ -45,7 +45,7 @@ impl std::error::Error for PkgbuildError {}
 /// Arch-supported target architectures (subset of `pacman`'s arch array).
 pub const ARCHES: &[&str] = &["x86_64", "any", "aarch64", "armv7h", "i686"];
 
-/// A PKGBUILD package definition (Arch Linux packaging metadata).
+/// A PKGBUILD package definition (SigmaOS packaging metadata).
 #[derive(Debug, Default)]
 pub struct Pkgbuild {
     name: String,

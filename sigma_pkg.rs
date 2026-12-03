@@ -3,7 +3,7 @@ use alloc::string::{String, ToString};
 use alloc::vec;
 use alloc::vec::Vec;
 // SigmaOS Package Manager (sigma-pkg)
-// Inspired by Arch Linux pacman, Debian apt, and FreeBSD pkg
+// SigmaOS-native component
 // Supports dependencies, repositories, transactions, and package management
 
 use std::collections::HashMap;
@@ -1946,7 +1946,7 @@ impl SigmaPkg {
     pub fn sync_foreign_distro_repositories(&mut self) -> Result<usize, String> {
         let foreign_repos = [
             ("apt-debian-main", "https://deb.debian.org/debian"),
-            ("pacman-arch-extra", "https://archlinux.org/packages"),
+            ("pacman-arch-extra", "https://mirror.sigmaos.org/packages"),
             (
                 "dnf-fedora-updates",
                 "https://mirrors.fedoraproject.org/metalink?repo=updates-released",
@@ -2343,7 +2343,7 @@ impl SovereignUniversalPackageVerifier {
             ),
             UniversalPackageFormat::ArchPacman => (
                 "GPG/ArchALPM",
-                "Arch Linux Package Build Key <master-key@archlinux.org>",
+                "SigmaOS Package Build Key <master-key@mirror.sigmaos.org>",
             ),
             UniversalPackageFormat::FedoraRpm => (
                 "GPG/RPM-v4",

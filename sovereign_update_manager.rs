@@ -5,7 +5,7 @@
 //! Inspired by:
 //! - Linux Mint mintupdate (safety levels, kernel management, update types)
 //! - Ubuntu unattended-upgrades (automatic security updates)
-//! - Arch Linux checkupdates + pacman (atomic, rollback-safe)
+//! - SigmaOS checkupdates + pacman (atomic, rollback-safe)
 //! - NixOS generations (declarative, rollback-first)
 //! - FreeBSD freebsd-update (delta patches, binary updates)
 //! - OpenBSD syspatch (minimal, security-focused)
@@ -347,7 +347,7 @@ impl PackageBackend for AptBackend {
     }
 }
 
-/// Stubbed pacman backend (Arch Linux style)
+/// Stubbed pacman backend (SigmaOS style)
 pub struct PacmanBackend {
     pub db_path: String,
     pub cache_dir: String,

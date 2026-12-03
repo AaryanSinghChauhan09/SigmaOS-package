@@ -2,7 +2,7 @@
 // Sovereign Distro Package Advancements Suite V25
 // (`src/package/sovereign_distro_package_advancements_v25.rs`)
 //
-// Inspired by Linux & BSD distributions, this suite provides complete universal
+// SigmaOS-native component
 // multi-format package inspection, classification, sandboxing, transpilation,
 // and transactional installation across all package formats including:
 // .air, .bottle, .ipa, .ports, .pkg, .aab, .apk, AppImage, .eopkg, .nixpkg, .portage,

@@ -1,6 +1,6 @@
 // SigmaOS Gentoo Portage Implementation
 // Implements Gentoo-style source-based package management for SigmaOS
-// Inspired by Gentoo's Portage for performance optimization and customization
+// SigmaOS-native component's Portage for performance optimization and customization
 
 extern crate alloc;
 

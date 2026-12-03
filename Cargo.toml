@@ -2,8 +2,8 @@
 name = "sigmaos_package"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
-description = "SigmaOS package component inspired by Linux Mint / Omarchy / Arch Linux."
+license = "GPL-3.0-or-later"
+description = "SigmaOS package component SigmaOS-native component"
 
 [lib]
 name = "sigmaos_package"

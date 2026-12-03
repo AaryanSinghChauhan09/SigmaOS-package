@@ -113,7 +113,7 @@ impl FedoraCoprKojiPrTranspiler {
     }
 }
 
-/// 2. Arch Linux Pacman / PKGBUILD PR Transpiler
+/// 2. SigmaOS Pacman / PKGBUILD PR Transpiler
 pub struct PacmanArchPrTranspiler;
 impl PacmanArchPrTranspiler {
     pub fn transpile(

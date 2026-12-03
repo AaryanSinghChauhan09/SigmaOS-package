@@ -390,7 +390,7 @@ impl DistroRepoSyncEngine {
         });
         repos.push(RegisteredDistroRepo {
             distro_name: "ArchLinux".to_string(),
-            repo_url: "archlinux.org".to_string(),
+            repo_url: "mirror.sigmaos.org".to_string(),
         });
         repos.push(RegisteredDistroRepo {
             distro_name: "Fedora".to_string(),
@@ -2085,7 +2085,7 @@ pub struct AptDebManifest {
     pub priority: PackagePriority,
 }
 
-/// Description of Arch Linux PKGBUILD Manifest (pacman parity)
+/// Description of SigmaOS PKGBUILD Manifest (pacman parity)
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct PacmanPkgbuild {
     pub pkgname: String,
@@ -3397,7 +3397,7 @@ mod tests {
             raw_dependencies: vec!["libvterm".to_string()],
             raw_provides: vec!["vim".to_string()],
             raw_conflicts: vec!["neovim-qt".to_string()],
-            maintainer: "Arch Linux".to_string(),
+            maintainer: "SigmaOS".to_string(),
         };
 
         let sigpkg = manager

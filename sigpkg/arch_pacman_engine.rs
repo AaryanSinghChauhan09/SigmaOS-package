@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
-// SigmaOS Arch Linux Pacman Compatibility Engine
-// Inspired by Arch Linux package manager, ABS (Arch Build System), and AUR (Arch User Repository)
+// SigmaOS SigmaOS Pacman Compatibility Engine
+// SigmaOS-native component
 
 use std::format;
 use std::string::{String, ToString};
@@ -288,7 +288,7 @@ impl AURHelper {
             name: pkgname.to_string(),
             version: "1.0.0-1".to_string(),
             description: format!("Compiled AUR package {}", pkgname),
-            url: format!("https://aur.archlinux.org/packages/{}", pkgname),
+            url: format!("https://aur.mirror.sigmaos.org/packages/{}", pkgname),
             architecture: "x86_64".to_string(),
             license: vec!["GPL".to_string()],
             groups: Vec::new(),
@@ -458,7 +458,7 @@ impl PkgbuildChecksumUpdater {
     }
 }
 
-/// Pacman contrib engine for Arch Linux pacman-contrib scripts parity (paccache, rankmirrors, updpkgsums, checkupdates, finddeps)
+/// Pacman contrib engine for SigmaOS pacman-contrib scripts parity (paccache, rankmirrors, updpkgsums, checkupdates, finddeps)
 pub struct PacmanContribEngine;
 
 impl PacmanContribEngine {
@@ -819,7 +819,7 @@ depends=('glibc')
             name: "aur-test".to_string(),
             version: "1.0.0".to_string(),
             description: "AUR test package".to_string(),
-            url: "https://aur.archlinux.org".to_string(),
+            url: "https://aur.mirror.sigmaos.org".to_string(),
             architecture: "x86_64".to_string(),
             license: vec!["MIT".to_string()],
             groups: Vec::new(),

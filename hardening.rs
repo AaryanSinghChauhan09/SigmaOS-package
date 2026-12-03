@@ -1,6 +1,6 @@
 // SigmaOS Package Hardening & Bootloader Deployment Module
 // Package signing, verification, multi-arch boot assembly code generation, and bootloader integration
-// Inspired by Arch pacman, Linux GRUB2/systemd-boot, and FreeBSD pkg security
+// SigmaOS-native component
 
 use std::collections::BTreeMap;
 use std::format;

@@ -139,7 +139,7 @@ impl SigmaDeltaEngine {
     /// Generate a delta manifest between `source` and `target` byte slices.
     ///
     /// Uses a sliding-window chunker (4 KB blocks) with rolling hash boundary
-    /// detection (inspired by rsync's rolling hash algorithm).
+    /// detection (SigmaOS-native component's rolling hash algorithm).
     pub fn generate_delta(source: &[u8], target: &[u8]) -> DeltaManifest {
         const CHUNK_SIZE: usize = 4096;
 

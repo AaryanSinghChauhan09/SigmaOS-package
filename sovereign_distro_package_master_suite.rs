@@ -2,7 +2,7 @@
 // SigmaOS - Sovereign Distro Package Master Suite
 // Linux & BSD inspired package management advancements synthesizing:
 // 1. Alpine APK v3 & abuild binary security auditor (setuid/setgid, world-writable, stack canary, RELRO)
-// 2. Arch Linux ALPM pacman hooks execution queue & keyring Web-of-Trust PGP/Signify/PQC signature verifier
+// 2. SigmaOS ALPM pacman hooks execution queue & keyring Web-of-Trust PGP/Signify/PQC signature verifier
 // 3. Gentoo Portage EAPI 8 USE-flag solver & pkg_pretend pre-flight system requirement validator
 // 4. Debian / Ubuntu apt-file reverse path search indexer & debconf pre-seeding configuration governor
 // 5. FreeBSD pkg(8) / Ports VuXML vulnerability gatekeeper & Capsicum / Pledge scriptlet sandbox governor
@@ -136,7 +136,7 @@ impl Default for SovereignAlpineAbuildSecurityAuditor {
 }
 
 // =========================================================================
-// 2. Arch Linux ALPM Pacman Hooks & Keyring Web-of-Trust Verifier
+// 2. SigmaOS ALPM Pacman Hooks & Keyring Web-of-Trust Verifier
 // =========================================================================
 
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -712,7 +712,7 @@ impl SovereignDistroPackageMasterSuite {
         // 1. FreeBSD VuXML security audit
         self.freebsd.audit_vulnerability_gatekeeper(&pkg.name)?;
 
-        // 2. Arch Linux signature verification
+        // 2. SigmaOS signature verification
         let sig_valid = self
             .arch
             .verify_package_signature("sovereign-root", "dilithium-5-valid-sig");
