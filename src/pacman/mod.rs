@@ -275,7 +275,7 @@ impl PacmanPackageManager {
         let mut upgraded = Vec::new();
 
         for package_name in self.database.list_installed_packages() {
-            if let Ok(_) = self.update(&package_name) {
+            if self.update(&package_name).is_ok() {
                 upgraded.push(package_name);
             }
         }
