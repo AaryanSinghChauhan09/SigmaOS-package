@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT OR GPL-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS Sovereign Update Manager
 //! (`src/package/sovereign_update_manager.rs`)
 //!

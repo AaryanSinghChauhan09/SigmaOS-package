@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Sovereign Distro Package Advancements Suite V5
 // Master Linux & BSD distro package parity features:
 // 1. Gentoo Portage & SigmaOS Distro Hardware Microarch Level Auto-Tuner (`SovereignDistroPackageMicroarchAutoTuner`):

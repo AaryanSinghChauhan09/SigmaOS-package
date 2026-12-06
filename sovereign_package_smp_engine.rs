@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Sovereign Package SMP Multi-Core Parallel Build Engine
 // SigmaOS-native component:
 // 1. Gentoo Portage `MAKEOPTS="-jN"` parallel compiler job scheduler & load average throttle

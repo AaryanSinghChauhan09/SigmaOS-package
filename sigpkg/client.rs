@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaPkg Repository Client
 // Implements the SIGPKG_DESIGN repository & trust model: a TUF-style client
 // that verifies signed repository metadata (root/timestamp/snapshot/targets),

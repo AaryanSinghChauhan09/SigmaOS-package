@@ -1,5 +1,5 @@
 use std::vec::Vec;
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Rolling Release System - SigmaOS Inspired
 // Provides continuous updates without major version bumps
 

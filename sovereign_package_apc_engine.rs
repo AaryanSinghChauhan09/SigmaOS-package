@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Sovereign Package Async Procedure Call (APC) & Asynchronous IPC Engine
 // SigmaOS-native component
 // FreeBSD Capsicum descriptor rights RPCs, and Mach IPC port rights:

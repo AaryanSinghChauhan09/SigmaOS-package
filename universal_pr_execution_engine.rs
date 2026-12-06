@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Universal Package Manager PR Transpiler & Execution Engine
 //
 // Transpiles foreign PR package submissions (apt/deb, pacman/PKGBUILD, dnf/rpm, apk, xbps,

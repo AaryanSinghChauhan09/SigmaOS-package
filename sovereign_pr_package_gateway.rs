@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Sovereign Universal Package Manager Pull Request Gateway Engine
 //
 // Bridges Linux & BSD distro package managers (apt, pacman, dnf, zypper, apk, xbps, ebuild, pkg, nix, flatpak, snap, appimage)

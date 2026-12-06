@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Sovereign Universal Multi-Distro Package Manager PR Gateway
 // (`src/package/sovereign_universal_multi_distro_pm_gateway.rs`)
 //

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Sovereign Distro Package Matrix Expansion Suite
 // SigmaOS-native component
 // SigmaOS / CachyOS ALPM hooks & microarchitecture optimization mirrors,

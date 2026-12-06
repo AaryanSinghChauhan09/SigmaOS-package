@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Poudriere Bulk Builder, Void xbps-src Chroot Builder, and Slackpkg Patch Engine Subsystem
 // Native Rust implementation of FreeBSD poudriere, Void Linux xbps-src, and Slackware slackpkg parity
 

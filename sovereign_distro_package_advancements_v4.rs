@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Sovereign Universal Package Advancements Suite V4
 // Universal Linux & BSD package format compatibility features:
 // 1. Universal Package Manager CLI Router (`SovereignUniversalPkgCliRouter`):

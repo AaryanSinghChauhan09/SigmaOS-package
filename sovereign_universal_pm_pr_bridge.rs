@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Sovereign Universal Package Manager PR Bridge Engine
 // (`src/package/sovereign_universal_pm_pr_bridge.rs`)
 //

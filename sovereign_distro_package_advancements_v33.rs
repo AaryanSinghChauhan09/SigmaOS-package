@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Sovereign Distro Package Advancements Suite V33
 // (`src/package/sovereign_distro_package_advancements_v33.rs`)
 //

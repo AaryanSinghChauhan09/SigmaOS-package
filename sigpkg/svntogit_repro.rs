@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS SVN-to-Git Migration & Reproducible Package Builder Subsystem
 // Native Rust implementation of SigmaOS svntogit and Reproducible Builds parity
 

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Universal Linux & BSD Package Management Advancements V51
 // SigmaOS-native component
 // APK (Alpine Linux), XBPS (Void Linux), pkg/ports (FreeBSD/OpenBSD/NetBSD),

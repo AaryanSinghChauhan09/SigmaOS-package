@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS AUR Rules, Linting & Reproducible Compilation Pipeline
 // Native Rust implementation of SigmaOS AUR security linting (namcap parity) & makepkg pipeline
 

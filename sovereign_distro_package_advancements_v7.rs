@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Sovereign Distro Package Advancements Suite V7
 // Master Linux & BSD distro package system parity features ensuring every package format works with SigmaOS:
 // 1. Universal Package Format Interop Orchestrator (`SovereignUniversalPackageManagerInteropOrchestrator`)

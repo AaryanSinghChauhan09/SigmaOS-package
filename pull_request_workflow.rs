@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Sovereign Package Pull Request Workflow Engine
 //
 // Translates and validates incoming pull-request package submissions across Linux & BSD package formats

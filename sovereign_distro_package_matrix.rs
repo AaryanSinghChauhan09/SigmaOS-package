@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Sovereign Distro Package Matrix Suite
 // SigmaOS-native component
 // NixOS / GNU Guix CAS, Fedora DNF5 & RPM-OSTree, SigmaOS Pacman & CachyOS ALPM, and OpenBSD Signify & Pledge/Unveil.

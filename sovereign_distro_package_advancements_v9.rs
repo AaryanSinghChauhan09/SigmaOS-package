@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Sovereign Distro Package Advancements Suite V9
 // Master Linux & BSD distro package system parity features ensuring every package manager format works with SigmaOS in Pull Request format:
 // 1. Universal PR Build Attestation Engine (`SovereignUniversalPrBuildAttestationEngine`):

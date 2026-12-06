@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Sovereign Distro Package Advancements Suite V6
 // Master Linux & BSD distro package parity features:
 // 1. Clear Linux & Gentoo Profile-Guided & Feedback-Driven Optimization Governor (`SovereignPgoFdoOptimizationGovernor`):

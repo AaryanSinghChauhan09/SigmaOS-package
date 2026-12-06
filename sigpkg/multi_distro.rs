@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Sovereign Multi-Distro Package Management Engine
 // Parity abstractions for APT, DNF, Pacman, Portage, and XBPS package systems.
 

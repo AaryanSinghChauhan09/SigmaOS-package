@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Sovereign Distro Package Advancements Suite V8
 // Master Linux & BSD distro package parity features:
 // 1. Qubes OS & Firecracker MicroVM Hermetic Sandbox (`SovereignMicrovmHermeticPackageSandboxEngine`):

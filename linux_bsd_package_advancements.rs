@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Linux & BSD Inspired Package Management Advancements Suite
 // Enhanced packaging innovations absorbing Debian/Ubuntu apt-listchanges & dpkg-divert,
 // Arch/CachyOS pacdiff & microarch parallel mirror routing, Fedora DNF5 advisories,

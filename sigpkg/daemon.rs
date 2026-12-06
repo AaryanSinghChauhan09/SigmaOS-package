@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaPkg Daemon (sigpkgd) — background repository maintenance
 // Implements the SIGPKG_DESIGN "Daemon responsibilities": periodic repository
 // sync with TUF metadata verification, update checking, and GC of orphaned

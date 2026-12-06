@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Sovereign Distro Package Master Suite
 // Linux & BSD inspired package management advancements synthesizing:
 // 1. Alpine APK v3 & abuild binary security auditor (setuid/setgid, world-writable, stack canary, RELRO)

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Sovereign DPLL SAT-Solver Package Dependency Engine for SigmaOS
 // Implements Davis-Putnam-Logemann-Loveland (DPLL) Boolean Satisfiability (SAT) solver
 // for zero-ambiguity multi-format cross-distro package dependency resolution.

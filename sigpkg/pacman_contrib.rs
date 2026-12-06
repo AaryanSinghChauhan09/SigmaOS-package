@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Pacman Contrib Utility Parity Suite
 // Native Rust implementation of pacman-contrib utilities:
 // Maccache, pacdiff, checkupdates, paclist, updpkgsums, paclog

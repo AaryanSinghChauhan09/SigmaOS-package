@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Sovereign Distro Package Advancements Suite V2
 // Linux & BSD inspired package management advancements absorbing:
 // 1. Arch / CachyOS pacdiff 3-way config merger & x86-64 v1..v4 microarch optimization mirror routing

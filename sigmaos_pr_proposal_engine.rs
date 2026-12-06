@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS SigmaOS Linux PR Proposal & Recipe Transpiler Engine
 // (`src/package/sigmaos_pr_proposal_engine.rs`)
 //
