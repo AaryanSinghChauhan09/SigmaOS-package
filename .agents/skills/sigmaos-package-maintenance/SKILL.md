@@ -1,6 +1,6 @@
 ---
 name: sigmaos-package-maintenance
-description: Maintain SigmaOS-package (system): Package component for SigmaOS
+description: "Maintain SigmaOS-package (system): Package component for SigmaOS"
 ---
 
 # SigmaOS-package Maintenance & Parity Skill
