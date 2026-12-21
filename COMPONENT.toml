@@ -3,7 +3,7 @@ name = "SigmaOS-package"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Package component for SigmaOS"
+description = "Package metadata and repository model for SigmaOS"
 upstream = []
 
 [contract]
