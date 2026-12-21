@@ -4,7 +4,7 @@ Package metadata and repository model for SigmaOS
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-package`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
