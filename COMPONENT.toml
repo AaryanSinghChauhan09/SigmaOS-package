@@ -7,7 +7,7 @@ description = "Package metadata and repository model for SigmaOS"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-package"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
