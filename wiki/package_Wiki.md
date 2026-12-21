@@ -1,6 +1,6 @@
 # SigmaOS-package Component Wiki
 
-Package component for SigmaOS
+Package metadata and repository model for SigmaOS
 
 ## Component contract
 
