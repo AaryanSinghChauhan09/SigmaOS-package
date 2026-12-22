@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Package component for SigmaOS
+- **Description:** Package metadata and repository model for SigmaOS
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-package` · Version `0.1.0` · Kind `sources_manager` · Category `Package Management`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

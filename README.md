@@ -1,6 +1,6 @@
 # SigmaOS-package
 
-- **Description:** Package component for SigmaOS
+- **Description:** Package metadata and repository model for SigmaOS
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~936 non-empty LOC
 - **Tests:** `tests/` present
